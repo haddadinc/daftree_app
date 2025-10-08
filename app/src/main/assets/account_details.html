@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل حساب - %%ACCOUNT_NAME%%</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+    <h1>تفاصيل حساب : %%ACCOUNT_NAME%%</h1>
+</header>
+<main>
+    <section>
+        <a href="/">&lt;&lt; العودة إلى القائمة الرئيسية</a>
+    </section>
+    <section id="summary-section">
+        <h2>ملخص الأرصدة</h2>
+        %%TOTALS_TABLE%%
+    </section>
+    <hr>
+    <section id="transactions-section">
+        <h2>كشف الحركات التفصيلي</h2>
+        %%TRANSACTION_TABLES%%
+    </section>
+</main>
+</body>
+</html>

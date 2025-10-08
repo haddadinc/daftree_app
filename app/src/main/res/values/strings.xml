@@ -1,0 +1,1009 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">دفتر اليوميات</string>
+    <string name="language_selection_title">اختر اللغة</string>
+    <string name="change_language">تغيير اللغة</string>
+    <string name="english">English</string>
+    <string name="arabic">العربية</string>
+    <string name="spanish">Español</string>
+    <string name="frances">Français</string>
+    <string name="deutsh">Deutsh</string>
+    <string name="turck">Türkçe</string>
+    <string name="russian">Русский</string>
+    <string name="select">اختر</string>
+    <string name="login_welcome_back">مرحباً بعودتك!</string>
+    <string name="login_email_hint">البريد الإلكتروني</string>
+    <string name="login_password_hint">كلمة المرور</string>
+    <string name="login_forgot_password">نسيت كلمة المرور؟</string>
+    <string name="login_button">تسجيل الدخول</string>
+    <string name="login_with_google">تسجيل الدخول بحساب Google</string>
+    <string name="login_no_account">ليس لديك حساب؟ <font color="#006492"><b>أنشئ حساباً</b></font></string>
+
+    <string name="register_title">إنشاء حساب جديد</string>
+    <string name="register_name_hint">الاسم الكامل</string>
+    <string name="register_button">إنشاء الحساب</string>
+    <string name="register_already_have_account">لديك حساب بالفعل؟ <font color="#006492"><b>سجل الدخول</b></font></string>
+
+    <string name="forgot_password_title">إعادة تعيين كلمة المرور</string>
+    <string name="forgot_password_message">أدخل بريدك الإلكتروني المسجل لإرسال رابط إعادة التعيين.</string>
+    <string name="forgot_password_send_button">إرسال</string>
+    <string name="forgot_password_cancel_button">إلغاء</string>
+    <string name="error_name_required">الاسم مطلوب</string>
+    <string name="error_email_required">البريد الإلكتروني مطلوب</string>
+    <string name="error_invalid_email">صيغة البريد الإلكتروني غير صحيحة</string>
+    <string name="error_password_required">كلمة المرور مطلوبة</string>
+    <string name="error_password_short">كلمة المرور يجب أن تكون 6 أحرف على الأقل</string>
+
+    <string name="register_creating_account">جاري إنشاء الحساب...</string>
+    <string name="register_success">تم إنشاء الحساب بنجاح</string>
+    <string name="register_failed">فشل التسجيل. حاول مرة أخرى.</string>
+    <string name="login_success">تم تسجيل الدخول بنجاح</string>
+    <string name="error_auth_failed">فشل تسجيل الدخول. تحقق من بياناتك.</string>
+    <string name="error_google_signin_failed">فشل تسجيل الدخول عبر جوجل</string>
+    <string name="forgot_password_sent">تم إرسال رابط إعادة التعيين إلى بريدك الإلكتروني</string>
+    <string name="error_generic">حدث خطأ ما. يرجى المحاولة مرة أخرى.</string>
+    <string name="main_title_accounts">الحسابات</string>
+    <string name="fab_add_account_desc">إضافة حساب جديد</string>
+    <string name="add_transaction_desc">إضافة عملية</string>
+    <string name="summary_debit">إجمالي المبلغ عليك</string>
+    <string name="summary_credit">إجمالي المبلغ لك</string>
+
+    <string name="summary_debit_acc">إجمالي المبلغ عليه</string>
+    <string name="summary_credit_acc">إجمالي المبلغ له</string>
+    <string name="currency_local">محلي</string>
+    <string name="menu_filter">فلترة</string>
+    <string name="filter_all">كل الحسابات</string>
+    <string name="filter_suppliers">موردين</string>
+    <string name="filter_customers">عملاء</string>
+    <string name="filter_general">عام</string>
+    <string name="add_transaction_title">إضافة عملية </string>
+    <string name="add_new_transaction">إضافة عملية جديدة</string>
+    <string name="account_name_hint">اسم الحساب</string>
+    <string name="amount_hint">المبلغ</string>
+    <string name="details_hint">التفاصيل </string>
+    <string name="type_credit">له (دائن)</string>
+    <string name="type_debit">عليه (مدين)</string>
+    <string name="save_button">حفظ العملية</string>
+    <string name="recent_transactions_label">آخر العمليات</string>
+    <string name="create_new_account_title">إنشاء حساب جديد</string>
+    <string name="phone_number_hint">رقم الهاتف (اختياري)</string>
+    <string name="account_type_label">نوع الحساب:</string>
+    <string name="menu_search">بحث</string>
+    <string name="menu_export_pdf">تصدير PDF</string>
+    <string name="menu_more">المزيد</string>
+    <string name="menu_share_pdf">مشاركة كـ PDF</string>
+    <string name="menu_print">طباعة</string>
+    <string name="total_balance_label">الرصيد الإجمالي:</string>
+    <string name="send_sms_desc">إرسال رسالة نصية</string>
+    <string name="edit_phone_title">تعديل رقم الهاتف</string>
+    <string name="date_hint">التاريخ</string>
+    <string name="currency_dollar">دولار</string>
+    <string name="currency_saudi">سعودي</string>
+    <string name="error_account_name_not_triple">اسم الحساب يجب أن يكون ثلاثياً على الأقل</string>
+    <string name="edit_transaction_title">عرض / تعديل العملية</string>
+    <string name="edit">تعديل</string>
+    <string name="delete">حذف</string>
+    <string name="delete_confirmation_title">تأكيد الحذف</string>
+    <string name="delete_confirmation_message">هل أنت متأكد من حذف هذه العملية؟ لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="yes_delete">نعم، حذف</string>
+    <string name="cancel">إلغاء</string>
+    <string name="calculator">آلة حاسبة</string>
+    <string name="ok">موافق</string>
+    <string name="add_new_account_title">إضافة حساب جديد</string>
+    <string name="add_account">إضافة الحساب</string>
+    <string name="account_type_hint">نوع الحساب</string>
+    <string name="account_type_general">عام</string>
+    <string name="account_type_customer">عملاء</string>
+    <string name="account_type_supplier">موردين</string>
+    <string name="error_select_from_list">الرجاء اختيار حساب من القائمة الموجودة.</string>
+    <string name="error_account_name_length">يجب أن يتكون الإسم ثنائي على الأقل.</string>
+    <string name="error_account_exists">هذا الحساب موجود بالفعل.</string>
+
+    <string name="transaction_type_arrow">سهم نوع العملية</string>
+    <string name="action_add_transaction_for_account">إضافة عملية</string>
+    <string name="navigation_drawer_open">فتح قائمة التنقل</string>
+    <string name="navigation_drawer_close">إغلاق قائمة التنقل</string>
+    <string name="nav_header_desc">رأس التنقل</string>
+    <string name="nav_header_subtitle">البريد الإلكتروني للمستخدم</string>
+    <string name="menu_add_amount">إضافة مبلغ</string>
+    <string name="menu_report_total_amounts">تقرير- إجمالي المبالغ</string>
+    <string name="menu_report_detailed_amounts">تقرير- تفاصيل كل المبالغ</string>
+    <string name="menu_report_monthly_amounts">تقرير- إجمالي المبالغ شهرياً</string>
+    <string name="menu_report_categories">تقرير- إجمالي التصنيفات</string>
+    <string name="menu_report_account_movement">تقرير- حركة الحسابات</string>
+    <string name="menu_automatic_recurrence">التكرار التلقائي</string>
+    <string name="menu_data_management">إدارة البيانات</string>
+    <string name="menu_backup_data">حفظ نسخة احتياطية</string>
+    <string name="menu_restore_data">استرجاع قاعدة البيانات</string>
+    <string name="menu_restore_data_other">استرجاع من دفتر الحسابات</string>
+    <string name="menu_google_drive">جوجل درايف</string>
+    <string name="menu_app_settings">إعدادات التطبيق</string>
+    <string name="menu_settings">الإعدادات</string>
+    <string name="menu_contact_support">للتواصل والدعم</string>
+    <string name="menu_about_app">حول البرنامج</string>
+    <string name="menu_share_app">مشاركة البرنامج</string>
+    <string name="menu_exit">إغلاق التطبيق</string>
+    <string name="action_search">بحث</string>
+    <string name="action_notifications">الإشعارات</string>
+    <string name="app_logo">شعار التطبيق</string>
+
+    <string name="calculator_title">الآلة الحاسبة</string>
+    <string name="button_clear">مسح</string>
+    <string name="button_equals">=</string>
+    <string name="button_ok">موافق</string>
+    <string name="error_invalid_expression">تعبير غير صالح</string>
+    <string name="confirm_delete_account_title">تأكيد حذف الحساب</string>
+    <string name="confirm_delete_account_message">هل أنت متأكد أنك تريد حذف حساب %1$s؟ سيتم حذف جميع العمليات المرتبطة به.</string>
+    <string name="account_updated_successfully">تم تحديث الحساب بنجاح</string>
+    <string name="account_deleted_successfully">تم حذف الحساب بنجاح</string>
+    <string name="confirm_logout_title">تأكيد تسجيل الخروج</string>
+    <string name="confirm_logout_message">هل أنت متأكد أنك تريد تسجيل الخروج؟</string>
+    <string name="button_logout">تسجيل الخروج</string>
+    <string name="error_calculation">خطأ في الحساب</string>
+    <string name="error_text">خطأ</string>
+    <string name="button_cancel">إلغاء</string>
+    <string name="action_logout">تسجيل خروج</string>
+    <string name="setting_title">الإعدادات</string>
+    <string name="profile_title">البيانات الشخصية</string>
+    <string name="error_account_name_empty">لا يمكن ان يكون الاسم فارغ ..!</string>
+    <string name="currencies_title">العملات</string>
+    <string name="company_name">الشركة (اختياري)</string>
+    <string name="user_address">العنوان</string>
+    <string name="full_name">الاسم الكامل</string>
+    <string name="phone_no">رقم الهاتف</string>
+    <string name="email_address">البريد الإلكتروني</string>
+    <string name="save_changes">حفظ التغييرات</string>
+    <string name="accounts_type_title">الحسابات</string>
+    <string name="reports_title">إنشاء التقارير</string>
+    <string name="start_date_hint">من تاريخ</string>
+    <string name="end_date_hint">إلى تاريخ</string>
+    <string name="enter_password">أدخل كلمة المرور</string>
+    <string name="confirm_password">تأكيد كلمة المرور</string>
+    <string name="confirm">تأكيد</string>
+    <string name="login">دخول</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="app_version_format">الإصدار: %d</string>
+    <string name="new_invoice_tit">فاتورة جديدة</string>
+    <string name="editr_invoice_tit">تعديل فاتورة</string>
+    <string name="item_default">إفتراضي</string>
+    <string name="notification_procedure">اضغط على زر \'بدء الخادم\' ثم أدخل العنوان التالي في متصفح الكمبيوتر (تأكد من أن الكمبيوتر والهاتف على نفس شبكة الواي فاي):</string>
+    <string name="start_server">بدء الخادم</string>
+    <string name="web_server_title">الاتصال بالسيرفر</string>
+    <string name="type_account_general">عام</string>
+    <string name="local_currency">محلي</string>
+    <string name="clients_account_type">عملاء</string>
+    <string name="error_deleted">لا يمكن حذف العنصر الافتراضي</string>
+    <string name="yes">نعم</string>
+    <string name="currency_deleted_successfully">تم حذف العمله بنجاح</string>
+    <string name="edite_name">الاسم</string>
+    <string name="edit_currency">تعديل عملة</string>
+    <string name="add_currency">إضافة عملة</string>
+    <string name="save">حفظ</string>
+    <string name="required_field">لا يمكن ان ان يكون الحقل فارغ</string>
+    <string name="currency_saved_successfully">تم الحفظ بنجاح</string>
+    <string name="error_name_length">يجب ان لا يتعدى الاسم عن كلمتين</string>
+    <string name="edit_account_type">تعديل تصنيف حساب</string>
+    <string name="add_account_type">إضافة تصنيف حساب</string>
+    <string name="no">لا</string>
+
+    <string name="menu_purchase_app">شراء التطبيق</string>
+    <string name="menu_watch_ad">مشاهدة إعلان (+2 عمليات)</string>
+    <string name="menu_google_login">تسجيل الدخول بـ Google</string>
+    <string name="menu_logout">تسجيل الخروج</string>
+    <string name="menu_invite_friend">دعوة صديق</string>
+    <string name="enter_invinate_code">أدخل كود الدعوة هنا</string>
+    <string name="btn_undo">تراجع</string>
+    <string name="btn_erase">مسح</string>
+    <string name="phone_contact">هاتف</string>
+    <string name="whats_app_contact">واتساب</string>
+    <string name="email_contact">إيميل</string>
+    <string name="welcome_title">مرحباً بك في تطبيق </string>
+    <string name="welcome_description">تطبيق احترافي ، الحل الذكي والآمن لإدارة كل حساباتك وديونك مباشرة من جوالك. \n                  سهولة فائقة: واجهة بسيطة وذكية تمكنك من تسجيل أي عملية مالية في ثوانٍ،  وتصديرها إلى ملفات PDF منسقة \n                 إدارة شاملة للحسابات: أنشئ ملفًا لكل عميل، مورد، أو حساب شخصي وتتبع كل معاملاته بدقة.</string>
+    <string name="currency_description"> لانشاء عملة بلدك اوتوماتيكبا قم بتفعيل خيار الموقع الجغرافي مالم فسيتم إنشاء اول عمله باسم محلي يمكنك تعديل الاسم فيما بعد من خيار العملات بالقائمة الجانبية</string>
+    <string name="free_plan_info">الخطة المجانية: 500 عملية إنشاء  مجاناً!\n استمتع بجميع مميزات التطبيق مع 500 عملية مجانية للتجربة.</string>
+    <string name="license_info">💎 الترخيص الكامل:              \n  • شراء مدى الحياة بمبلغ 12 دولار - دفعة واحدة فقط                \n• إمكانية الاستخدام على جهازين                \n• عروض أسعار غير محدودة               \n• دعم فني مجاني                \n• تحديثات مستمرة\n</string>
+    <string name="contact_info">📞 للتواصل والاستفسارات:                \nهاتف: +967772838384 - +967734249712                \nواتساب: +967772838384 - +967734249712                \nبريد إلكتروني: salah22app@gmail.com\n</string>
+    <string name="developer_info">إنشاء وتطوير: المهندس صلاح أحمد الحداد</string>
+    <string name="phone_number_uri">tel:+967772838384</string>
+    <string name="whatsapp_uri">https://wa.me/+967772838384?text=</string>
+    <string name="email_uri">mailto:salah22app@gmail.com</string>
+    <string name="email_subject">السلام عليكم\nعندي استفسار حول تطبيق إنشاء عروض اسعار</string>
+    <string name="send_email_chooser_title">بواسطة تطبيق دفتر اليوميات</string>
+    <string name="info_same_trans">توجد عملية مشابهة تمامًا في نفس اليوم. هل أنت متأكد من رغبتك في حفظ هذه العملية أيضًا؟</string>
+    <string name="caution_titel">تحذير</string>
+    <string name="yes_save">نعم، حفظ</string>
+    <string name="wronge_currency">عملة غير صالحة، يرجى الاختيار من القائمة.</string>
+    <string name="details_required">يجب ادخال التفاصيل</string>
+    <string name="amount_required">المبلغ مطلوب</string>
+    <string name="wronge_account">الحساب غير صحيح, اختار من القائمة</string>
+    <string name="required">مطلوب</string>
+    <string name="cant_open_app">لا يمكن فتح التطبيق</string>
+    <string name="device_limit_exceeded_title">تحذير: تجاوز الحد الأقصى للأجهزة</string>
+    <string name="device_limit_exceeded_message">تم تسجيل الدخول بهذا الحساب على جهازين بالفعل\nللمتابعة يجب إزالة أحد الأجهزة أدناه:\n</string>
+    <string name="device_removal_instructions">اضغط على \'إزالة\' بجانب الجهاز الذي تريد إلغاء تسجيله\nأو اضغط \'متابعة كمجاني\' للدخول بخطة مجانية</string>
+    <string name="continue_as_free_user">متابعة كمجاني</string>
+    <string name="confirm_removal_title">تأكيد الحذف</string>
+    <string name="confirm_removal_message">\n    هل تريد إزالة الجهاز %1$s (معرّف: %2$s) من قائمة الأجهزة المصرح بها؟</string>
+    <string name="remove">إزالة</string>
+    <string name="device_removed_success">تم إزالةالجهاز بنجاح</string>
+    <string name="device_removal_failed">فشل في إزالة الجهاز</string>
+    <string name="not_specified">غير محدد</string>
+    <string name="purchase_code_instructions_part1">تفاصيل شراء الكود</string>
+
+    <string name="device_last_activate">آخر نشاط: </string>
+    <string name="device_name">Samsung Galaxy S21</string>
+    <string name="device_details">SM-G991B • Android 13</string>
+    <string name="remove_device">إزالة الجهاز</string>
+    <string name="login_now">سجل الدخول الان</string>
+    <string name="error_generating_code">خطأ في توليد الكود</string>
+    <string name="purchase_code_label">شراء الكود</string>
+    <string name="code_copied_success">تم نسخ الكود بنجاح!</string>
+    <string name="whatsapp_greeting">السلام عليكم</string>
+    <string name="whatsapp_purchase_request">أريد شراء ترخيص تطبيق عروض الأسعار</string>
+    <string name="purchase_code_label_whatsapp">"🔑 الكود المميز:  %1$s "</string>
+    <string name="whatsapp_payment_details_request">يرجى تفعيل الترخيص وإرسال تفاصيل الدفع</string>
+    <string name="whatsapp_thank_you">" شكراً لكم"</string>
+    <string name="whatsapp_not_found">تعذر فتح واتساب\n</string>
+
+
+    <string name="account_email_label">"📧 الحساب: %1$s "</string>
+    <string name="purchase_instructions_title">" 📋 تعليمات الشراء:"</string>
+    <string name="purchase_instruction_step1">" 1. انسخ الكود المميز أدناه "</string>
+    <string name="purchase_instruction_step2">"2. تواصل مع مطور التطبيق عبر واتساب  "</string>
+    <string name="purchase_instruction_step3">" 3. أرسل الكود مع طلب شراء الترخيص  "</string>
+    <string name="purchase_instruction_step4">" 4. بعد تأكيد الدفع، سيتم تفعيل حسابك"</string>
+    <string name="license_price_lifetime">"💰 سعر الترخيص: 12 دولار $ مدى الحياة  "</string>
+    <string name="device_usage_limit">" 📱 يمكن استخدامه على جهازين "</string>
+    <string name="note_auto_logout">" ⚠️ ملاحظة: سيتم تسجيل خروجك تلقائياً بعد نسخ الكود"</string>
+    <string name="welcome_word">"مرحباً, "</string>
+    <string name="manage_devices">إدارة الأجهزة</string>
+    <string name="signout">تسجيل الخروج</string>
+    <string name="google_account">حساب Google</string>
+    <string name="account_detail_activity_help">- قم بالنقر على زر الإضافة اسفل الشاشة لإضافة عملية جديدة\n-  قم بالنقر المطول على اي عملية مالية للتعديل او الحذف\n</string>
+    <string name="transaction_limit">لقد استهلكت جميع عملياتك المجانية\n يمكنك الان اضافة ثلاث عمليات كحصة مجانية لكل يوم. \n كما يمكنك الحصول على المزيد من خلال:</string>
+    <string name="trans_limit_titel">انتهت العمليات المجانية!</string>
+    <string name="daily_limit_titel">تم استيفاء الحصة اليومية</string>
+    <string name="daily_limit">لقد استهلكت حصتك المجانية اليومية من العمليات لهذا اليوم.\nكما يمكنك الحصول على المزيد من خلال دعوة صديق: \n للحصول على عدد غير محدود من العمليات، يرجى شراء التطبيق.</string>
+    <string name="privacy_policy_text1" translatable="false">
+        <![CDATA[
+        <h1>سياسة الخصوصية لتطبيق دفتر اليوميات</h1>
+        <p><b>آخر تحديث: 17 أغسطس 2025</b></p>
+        <p>نشكرك على استخدام تطبيق دفتر اليوميات. خصوصيتك تهمنا، وهذه السياسة توضح كيفية جمعنا واستخدامنا وحمايتنا لمعلوماتك.</p>
+
+        <h2>1. البيانات التي نجمعها</h2>
+        <p>لتقديم خدماتنا، نقوم بجمع الأنواع التالية من البيانات:</p>
+        <ul>
+            <li><b>البيانات الشخصية:</b> اسمك، بريدك الإلكتروني، رقم هاتفك، وعنوانك (اختياري)، والتي تقدمها عند إعداد ملفك الشخصي.</li>
+            <li><b>البيانات المالية:</b> أسماء الحسابات، أنواع الحسابات، العملات، وتفاصيل العمليات المالية (المبالغ، التواريخ، التفاصيل) التي تقوم بإدخالها.</li>
+            <li><b>بيانات المزامنة:</b> يتم تخزين نسخة من بياناتك المالية والشخصية بشكل آمن على خوادم Google Firestore لتمكين ميزة المزامنة بين أجهزتك وحفظ نسخة احتياطية.</li>
+            <li><b>بيانات الموقع (لمرة واحدة):</b> عند التسجيل لأول مرة، نطلب إذن الوصول إلى موقعك الجغرافي التقريبي <b>لمرة واحدة فقط</b> بهدف تحديد عملتك المحلية تلقائيًا. نحن لا نقوم بتخزين أو تتبع موقعك بعد هذه العملية.</li>
+        </ul>
+
+        <h2>2. كيف نستخدم بياناتك</h2>
+        <p>نستخدم البيانات التي نجمعها للأغراض التالية:</p>
+        <ul>
+            <li>لتوفير الوظائف الأساسية للتطبيق، مثل تسجيل الحسابات والعمليات.</li>
+            <li>لتمكين ميزة المزامنة السحابية الآمنة.</li>
+            <li>لإنشاء التقارير والفواتير بصيغة PDF.</li>
+            <li>لتأمين تطبيقك عبر كلمة المرور أو البصمة.</li>
+            <li>لتفعيل ميزة استعادة كلمة المرور عبر رفع ملف إلى حسابك الشخصي في Google Drive (بموافقتك الصريحة في كل مرة).</li>
+        </ul>
+
+        <h2>3. مشاركة البيانات</h2>
+        <p><b>نحن لا نبيع أو نشارك بياناتك الشخصية أو المالية مع أي طرف ثالث لأغراض تسويقية.</b> يتم تخزين بياناتك فقط على البنية التحتية الآمنة لشركة جوجل (Firebase Authentication, Firestore) وحسابك الخاص في Google Drive (لميزة استعادة كلمة المرور).</p>
+
+        <h2>4. أمان البيانات</h2>
+        <p>نحن نأخذ أمان بياناتك على محمل الجد:</p>
+        <ul>
+            <li>تستخدم المزامنة السحابية قواعد أمان صارمة تضمن أن لا أحد يستطيع الوصول إلى بياناتك غيرك.</li>
+            <li>كلمة المرور الخاصة بقفل التطبيق يتم تخزينها محليًا على جهازك فقط ولا تتم مزامنتها مع السحابة.</li>
+            <li>بيانات بصمة الإصبع يتم التعامل معها بشكل آمن من خلال نظام أندرويد نفسه ولا يتم تخزينها في التطبيق.</li>
+        </ul>
+
+        <h2>5. الاحتفاظ بالبيانات وحذفها</h2>
+        <p>يتم الاحتفاظ ببياناتك طالما أن حسابك نشط. يمكنك حذف حساباتك وعملياتك في أي وقت من خلال التطبيق، وسيتم حذفها من قاعدة البيانات المحلية والسحابية عند المزامنة التالية.</p>
+
+        <h2>6. التواصل معنا</h2>
+        <p>إذا كان لديك أي أسئلة بخصوص سياسة الخصوصية، يمكنك التواصل معنا عبر وسائل الاتصال المتاحة في قسم "التواصل والدعم" داخل التطبيق.</p>
+        ]]>
+    </string>
+    <string name="privacy_policy_text">
+        <![CDATA[
+        <h1>سياسة الخصوصية لتطبيق دفتر اليوميات</h1>
+        <p><b>آخر تحديث: 13 سبتمبر 2025</b></p>
+        <p>نشكرك على استخدام تطبيق دفتر اليوميات. خصوصيتك تهمنا، وهذه السياسة توضح كيفية جمعنا واستخدامنا وحمايتنا لمعلوماتك.</p>
+
+        <h2>1. البيانات التي نجمعها</h2>
+        <p>لتقديم خدماتنا، نقوم بجمع الأنواع التالية من البيانات:</p>
+        <ul>
+            <li><b>البيانات الشخصية:</b> اسمك، بريدك الإلكتروني، رقم هاتفك، وعنوانك (اختياري)، والتي تقدمها عند إعداد ملفك الشخصي.</li>
+            <li><b>البيانات المالية:</b> أسماء الحسابات، أنواع الحسابات، العملات، وتفاصيل العمليات المالية (المبالغ، التواريخ، التفاصيل) التي تقوم بإدخالها.</li>
+            <li><b>بيانات المزامنة:</b> يتم تخزين نسخة من بياناتك المالية والشخصية بشكل آمن على خوادم Google Firestore لتمكين ميزة المزامنة بين أجهزتك وحفظ نسخة احتياطية.</li>
+            <li><b>بيانات الموقع (لمرة واحدة):</b> عند التسجيل لأول مرة، نطلب إذن الوصول إلى موقعك الجغرافي التقريبي <b>لمرة واحدة فقط</b> بهدف تحديد عملتك المحلية تلقائيًا. نحن لا نقوم بتخزين أو تتبع موقعك بعد هذه العملية.</li>
+        </ul>
+
+        <h2>2. كيف نستخدم بياناتك</h2>
+        <p>عند استخدامك للتطبيق، قد نطلب منك تقديم معلومات شخصية معينة، والتي قد تشمل على سبيل المثال لا الحصر للأغراض التالية:</p>
+        <ul>
+            <li>توفير وتشغيل التطبيق: لتمكينك من استخدام جميع ميزات التطبيق، بما في ذلك إنشاء العمليات المالية ، وإدارة بياناتك الشخصية، وحفظ البيانات.</li>
+           <li>لإدارة حسابك، وتطبيق قيود الترخيص (مثل حد الجهازين لكل حساب)، وتتبع حالة اشتراكك (مجاني/مميز).</li>
+ <li>لتمكين ميزة المزامنة السحابية الآمنة.</li>
+       <li>لإرسال إشعارات مهمة إليك بخصوص تحديثات التطبيق، أو ميزات جديدة، أو رسائل ترويجية (إذا وافقت على تلقيها).</li>
+ <li>لعرض إعلانات مكافأة داخل التطبيق، والتي تتيح لك الوصول إلى ميزات إضافية. يتم ذلك بالتعاون مع مزودي الإعلانات.</li>
+     <li> لحماية التطبيق ومستخدميه من الأنشطة الاحتيالية أو غير المصرح بها.
+</li>
+ <li>للامتثال للمتطلبات القانونية والتنظيمية المعمول بها.</li>
+ <li>لإنشاء التقارير والفواتير بصيغة PDF.</li>
+            <li>لتأمين تطبيقك عبر كلمة المرور أو البصمة.</li>
+            <li>لتفعيل ميزة استعادة كلمة المرور عبر رفع ملف إلى حسابك الشخصي في Google Drive (بموافقتك الصريحة في كل مرة).</li>
+        </ul>
+
+        <h2>3. مشاركة البيانات</h2>
+        <p><b>نحن لا نبيع أو نشارك بياناتك الشخصية أو المالية مع أي طرف ثالث لأغراض تسويقية.</b> يتم تخزين بياناتك فقط على البنية التحتية الآمنة لشركة جوجل (Firebase Authentication, Firestore) وحسابك الخاص في Google Drive (لميزة استعادة كلمة المرور).</p>
+
+        <h2>4. أمان البيانات</h2>
+        <p>نحن نأخذ أمان بياناتك على محمل الجد:</p>
+        <ul>
+            <li>تستخدم المزامنة السحابية قواعد أمان صارمة تضمن أن لا أحد يستطيع الوصول إلى بياناتك غيرك.</li>
+            <li>كلمة المرور الخاصة بقفل التطبيق يتم تخزينها محليًا على جهازك فقط ولا تتم مزامنتها مع السحابة.</li>
+            <li>بيانات بصمة الإصبع يتم التعامل معها بشكل آمن من خلال نظام أندرويد نفسه ولا يتم تخزينها في التطبيق.</li>
+        </ul>
+
+        <h2>5. الاحتفاظ بالبيانات وحذفها</h2>
+        <p>يتم الاحتفاظ ببياناتك طالما أن حسابك نشط. يمكنك حذف حساباتك وعملياتك في أي وقت من خلال التطبيق، وسيتم حذفها من قاعدة البيانات المحلية والسحابية عند المزامنة التالية.</p>
+
+        <h2>6. التواصل معنا</h2>
+        <p>إذا كان لديك أي أسئلة بخصوص سياسة الخصوصية، يمكنك التواصل معنا عبر وسائل الاتصال المتاحة في قسم "التواصل والدعم" داخل التطبيق.</p>
+        ]]>
+    </string>
+    <string name="privacy_policy_titel">سياسة الخصوصية</string>
+    <string name="menu_privacy_policy">سياسة الخصوصية</string>
+    <string name="menu_update_app">تحديث التطبيق</string>
+    <string name="device_remove_tit">تم إزالة الجهاز</string>
+    <string name="device_remove">تم ازالة هذا الجهاز من قائمة الاجهزة المصرح لها بهذا الحساب\nولم يعد بإمكانك الإضافة او التعديل او تصفح التقارير لهذا الحساب وشكراً</string>
+    <string name="reward_message">🎁 تهانينا! لقد حصلت على 3 نقاط مكافأة ترحيب.</string>
+    <string name="welcome_message">مرحباً بك في تطبيق دفتر اليوميات!</string>
+    <string name="invite_friend_msg">\n✨ قام صديقك %1$s بدعوتك لتجربة تطبيق %2$s ✨\n
+🚀 الحل الذكي والآمن لإدارة كل حساباتك وديونك مباشرة من جوالك\n\n
+🎁 استخدم الرابط الخاص بي لتحصل على مكافأة عند التسجيل:\n\n
+        %3$s \n\n
+ ℹ️ للمزيد من المعلومات  عن التطبيق يمكنك زيارة الموقع التالي:\n\n
+        %4$s </string>
+    <!--        ☁️ تتم المزامنة تلقائيًا مع حسابك الخاص، مما يضمن عدم ضياعها حتى لو فقدت هاتفك، ويمكنك الوصول إليها من أي جهاز.\n-->
+    <!--🔒بإمكانك قفل التطبيق بكلمة مرور أو ببصمة إصبعك.\n-->
+    <!--🌐 يمكنك تسجيل وتصفح كل عملياتك في أي وقت بدون إنترنت، وسيتم المزامنة تلقائيًا عند توفر الشبكة.\n-->
+    <!--🔄 اذا كان لديك بيانات في تطبيقات قديمة أو نسخ احتياطية؟ يمكنك استيرادها بسهولة ومتابعة عملك بدون انقطاع.\n-->
+    <!--استخدم الرابط الخاص بي لتحصل على مكافأة عند التسجيل:\n\n-->
+    <!--%3$s-->
+    <!--</string>-->
+    <string name="referral_already_registered">أنت مسجل مسبقاً ولا يمكنك استخدام رابط الدعوة للحصول على النقاط.</string>
+    <string name="device_limit_exceeded">لقد وصلت للحد الأقصى من الأجهزة المسجلة.</string>
+    <string name="error_add_device">خطأ في التحقق من الترخيص:  %1$s</string>
+    <string name="device_added_successfully">تم إضافة الجهاز بنجاح</string>
+    <string name="location_permission_denied">لم يتم منح الإذن، سيتم إضافة العملة الافتراضية.</string>
+    <string name="permission_denied">تم رفض الإذن بشكل دائم. الرجاء تمكينه من إعدادات التطبيق</string>
+    <string name="login_cancel">تم إلغاء تسجيل الدخول.</string>
+    <string name="verify_email">تم التسجيل بنجاح!</string>
+    <string name="verify_email_message">لقد أرسلنا رابط تحقق إلى بريدك الإلكتروني. يرجى النقر عليه لتفعيل حسابك بشكل كامل</string>
+    <string name="understand_action">فهمت، سأتحقق من بريدي</string>
+    <string name="register_start">جاري إنشاء حسابك...</string>
+    <string name="general_notif">عام</string>
+    <string name="synced_notif">مزامنة</string>
+    <string name="unsynced_notif">عمليات معلقة</string>
+    <string name="channel_general_name">الإشعارات العامة</string>
+    <string name="channel_general_desc">إشعارات حول التحديثات والمعلومات العامة</string>
+    <string name="channel_important_name">إشعارات هامة</string>
+    <string name="channel_important_desc">إشعارات تخص العمليات المالية الهامة</string>
+    <string name="error_no_uid">المستخدم الحالي غير مسجل الدخول.</string>
+    <string name="sync_listeners_attached">تم تفعيل مستمعي المزامنة.</string>
+    <string name="error_fetch_accounts">فشل في تلقي تغييرات الحسابات.</string>
+    <string name="error_fetch_transactions">فشل في تلقي تغييرات المعاملات.</string>
+    <string name="error_fetch_currencies">فشل في تلقي تغييرات العملات.</string>
+    <string name="error_fetch_account_types">فشل في تلقي تغييرات أنواع الحسابات.</string>
+    <string name="error_fetch_user">فشل في تلقي تغييرات بيانات المستخدم.</string>
+    <string name="sync_accounts_applied">تم تطبيق %1$d تغييرات على الحسابات.</string>
+    <string name="sync_transactions_applied">تم تطبيق %1$d تغييرات على المعاملات.</string>
+    <string name="sync_currencies_applied">تم تطبيق %1$d تغييرات على العملات.</string>
+    <string name="sync_account_types_applied">تم تطبيق %1$d تغييرات على أنواع الحسابات.</string>
+    <string name="sync_user_applied">تم تحديث بيانات المستخدم.</string>
+    <string name="start_impoart_accounts">جاري استيراد الحسابات...</string>
+    <string name="start_impoart_userProfile">جاري استيراد البيانات الشخصية</string>
+    <string name="impoarting_accounts">"استيراد الحسابات: "</string>
+    <string name="fail_impoart_accounts">"فشل في جلب الحسابات: "</string>
+    <string name="start_impoart_currencies">جاري استيراد العملات...</string>
+    <string name="impoarting_currencies">"استيراد العملات: "</string>
+    <string name="fail_impoart_currencies">"فشل في جلب العملات: "</string>
+    <string name="start_impoart_transactions">جاري استيراد العمليات...</string>
+    <string name="impoart_transactions">"استيراد العمليات: "</string>
+    <string name="fail_impoart_transactions">"فشل في جلب العمليات المالية: "</string>
+    <string name="start_impoart_accountTypes">جاري استيراد انواع الحسابات المخصصة...</string>
+    <string name="impoart_accountTypes">"استيراد أنواع الحسابات: "</string>
+    <string name="fail_impoart_accountTypes">"فشل في جلب أنواع الحسابات: "</string>
+    <string name="daily_plan_tit">📌 تم تجديد خطتك اليومية</string>
+    <string name="daily_plan_msg">سيتم الآن إعادة مزامنة العمليات المعلقة تلقائياً.</string>
+    <!-- Report Strings -->
+
+    <string name="report_title_detailed_statement">كشف حساب تفصيلي</string>
+    <string name="report_subtitle_account">الحساب: %s</string>
+    <string name="report_subtitle_account_type">نوع الحساب: %s</string>
+    <string name="report_period_all">لكامل الفترات</string>
+    <string name="report_period_from_to">الفترة من: %s إلى: %s</string>
+    <string name="report_currency">العملة: %s</string>
+    <string name="report_column_date">التاريخ</string>
+    <string name="report_column_details">التفاصيل</string>
+    <string name="report_column_debit">مدين (عليكم)</string>
+    <string name="report_column_credit">دائن (لكم)</string>
+    <string name="report_column_balance">الرصيد</string>
+    <string name="report_column_account_name">اسم الحساب</string>
+    <string name="report_column_balance_type">نوع الرصيد</string>
+    <string name="report_column_last_transaction_date">تاريخ آخر حركة</string>
+    <string name="report_column_month">الشهر</string>
+    <string name="report_column_total_debit">إجمالي الصادر (عليهم)</string>
+    <string name="report_column_total_credit">إجمالي الواصل (لهم)</string>
+    <string name="report_column_net_movement">صافي الحركة</string>
+    <string name="report_column_final_balance">الرصيد النهائي</string>
+    <string name="report_balance_type_debit">عليكم</string>
+    <string name="report_balance_type_credit">لكم</string>
+    <string name="report_totals">الإجماليات</string>
+    <string name="report_final_balance_debit">الرصيد النهائي - عليكم</string>
+    <string name="report_final_balance_credit">الرصيد النهائي - لكم</string>
+    <string name="report_total_balances">إجمالي الأرصدة</string>
+    <string name="report_no_data">لا توجد أي عمليات لهذا الحساب بأي عملة.</string>
+    <string name="report_signature_accountant">توقيع المحاسب</string>
+    <string name="report_signature_manager">توقيع المدير</string>
+
+    <!-- Header Strings -->
+    <string name="header_page">صفحة 2%d | تاريخ الطباعة: 1%s</string>
+    <string name="page">صفحة </string>
+    <!--    <string name="print_date"> تاريخ الطباعة </string>-->
+    <!--    <string name="period">للفترة </string>-->
+    <!--    <string name="from"> من </string>-->
+    <!--    <string name="to">" الى "</string>-->
+    <!--    <string name="all_periods">" كل الفترات "</string>-->
+
+    <string name="print_date">تاريخ الطباعة</string>
+    <string name="account">الحساب </string>
+    <string name="account_type">نوع الحساب</string>
+    <string name="currency">العملة</string>
+    <string name="on_currency">بعملة: </string>
+    <string name="all_currencies">كل العملات</string>
+    <string name="period">الفترة</string>
+    <string name="from">من</string>
+    <string name="to">إلى</string>
+    <string name="all_periods">كل الفترات</string>
+    <string name="monthly_summary">ملخص الحركة الشهرية: </string>
+    <string name="detailed_statement">كشف حساب تفصيلي</string>
+    <string name="detailed_statement_currency"> كشف حساب بعملة: </string>
+
+    <string name="report_title_monthly_summary">ملخص الحركة الشهرية</string>
+    <string name="monthly_account_moves">الحركة الشهريه لحساب</string>
+    <string name="monthly_account_summary">كشف حساب شهري</string>
+    <string name="consolidated_movement">كشف حركة مجمع</string>
+    <string name="consolidated_balances">تقرير أرصدة الحسابات</string>
+    <string name="account_name">اسم الحساب</string>
+    <string name="balance_type">نوع الرصيد</string>
+    <string name="balance">الرصيد</string>
+    <string name="last_transaction_date">تاريخ آخر حركة</string>
+    <string name="month">الشهر</string>
+    <string name="total_debit">إجمالي الصادر</string>
+    <string name="total_credit">إجمالي الواصل</string>
+    <string name="net_movement">صافي الحركة</string>
+    <string name="final_balance">الرصيد النهائي</string>
+    <string name="date">التاريخ</string>
+    <string name="details">التفاصيل</string>
+    <string name="debit">مدين</string>
+    <string name="credit">دائن</string>
+    <string name="cumulative_balance">الرصيد التراكمي</string>
+    <string name="totals">الإجماليات</string>
+    <string name="previous_balance">الرصيد السابق</string>
+    <string name="no_data">لا توجد بيانات</string>
+    <string name="accountant_signature">توقيع المحاسب</string>
+    <string name="manager_signature">توقيع المدير</string>
+    <string name="menu_new_bill">فاتورة جديدة</string>
+    <string name="menu_reports">التقارير</string>
+    <string name="menu_profile">البيانات الشخصية</string>
+    <string name="menu_currencies">العملات</string>
+    <string name="menu_account_types">تصنيفات الحسابات</string>
+    <string name="menu_settings_securety">الأمان</string>
+    <string name="menu_password_lock">قفل بكلمة مرور</string>
+    <string name="menu_biometric_lock">قفل بالبصمة</string>
+    <string name="menu_help_support">الدعم والمساعدة</string>
+    <string name="menu_help">المساعدة</string>
+    <string name="menu_privacy_policy_update">تحديثات سياسة الخصوصية والتطبيق</string>
+    <string name="account_label">الحساب: %1$s</string>
+    <string name="period_from_to">الفترة من: %1$s إلى: %2$s</string>
+    <string name="period_all">لكامل الفترات</string>
+    <string name="no_data_found">لا توجد أي عمليات لهذا الحساب بأي عملة.</string>
+    <string name="monthly_type_summary">الحركة الشهرية الإجمالية</string>
+
+
+    <string name="local">محلي</string>
+    <string name="cancel_1">إلغاء</string>
+    <string name="new_">🎁 مكافأة جديدة!</string>
+    <string name="ar_long_text"> صديقاً! شكراً لك، لقد حصلت على </string>
+    <string name="ar_long_text_1"> عملية إضافية.</string>
+    <string name="s">\\s+</string>
+    <string name="ok_1">موافق</string>
+    <string name="general">عام</string>
+    <string name="ar_text_9">حصلت على </string>
+    <string name="new_1"> نقاط جديدة بفضل دخول مستخدم جديد بواسطة رابط دعوتك الخاص!</string>
+    <string name="ar_long_text_2"> قم بدعوةأصدقاء اكثر لتحصل على النسخة الكاملة مجاناً.</string>
+    <string name="string_2f">%,.2f</string>
+    <string name="string_">[,]</string>
+    <string name="append">).append(</string>
+    <string name="ar_text_9_1">لقد دعوت </string>
+    <string name="save_1">حفظ</string>
+    <string name="delete_1">حذف</string>
+    <string name="ar_text_5">مطلوب</string>
+    <string name="account_1">نوع الحساب: </string>
+    <string name="ar_long_text_3">🎉 مكافأة الدعوة🎉</string>
+    <string name="account_2">كل الحسابات</string>
+    <string name="ar_text_5_1">سعودي</string>
+    <string name="ar_text_5_2">دولار</string>
+    <string name="ar_text_10">الإجماليات</string>
+    <string name="RewardManager">RewardManager </string>
+    <string name="ar_text_7">التاريخ</string>
+    <string name="ar_text_8">التفاصيل</string>
+    <string name="ar_text_6">الرصيد</string>
+    <string name="account_3">اسم الحساب</string>
+    <string name="ar_text_5_3">حسناً</string>
+    <string name="confirm_1">تأكيد الحذف</string>
+    <string name="login_1">يجب تسجيل الدخول أولاً</string>
+    <string name="FROM_accounts_acc">FROM accounts acc </string>
+    <string name="GROUP_BY_accid">GROUP BY acc.id </string>
+    <string name="ad_rewards">, ad_rewards=</string>
+    <string name="string_0f">%,.0f</string>
+    <string name="account_4">الحساب: </string>
+    <string name="ar_text_8_1"> بعمله: </string>
+    <string name="account_5">لا توجد أي عمليات لهذا الحساب بأي عملة.</string>
+    <string name="previous">الرصيد السابق</string>
+    <string name="general_1"> للمعاملة: </string>
+    <string name="senderUid"> senderUid: </string>
+    <string name="createdAt"> createdAt: </string>
+    <string name="ar_long_text_4">حقل points مفقود أو غير صحيح للإشعار: </string>
+    <string name="defaultCurrencyName">defaultCurrencyName: </string>
+    <string name="edit_1">تعديل حساب</string>
+    <string name="ddMMyyyy">dd-MM-yyyy</string>
+    <string name="ar_long_text_5">جاري إنشاء التقرير...</string>
+    <string name="transactions_count">transactions_count=</string>
+    <string name="ar_long_text_6">الرصيد النهائي - لكم</string>
+    <string name="ar_long_text_7">الرصيد النهائي - عليكم</string>
+    <string name="textplain">text/plain</string>
+    <string name="yyyyMMdd_HHmm">yyyy-MM-dd HH:mm</string>
+    <string name="nn">\n\n</string>
+    <string name="ar_long_text_8">الحركة الشهرية الإجمالية</string>
+    <string name="ar_long_text_9">كشف حركة مجمع</string>
+    <string name="ar_long_text_10">ملخص أرصدة: </string>
+    <string name="ar_long_text_11">لا يوجد مستخدم مسجل حاليًا. فشلت الاستعادة.</string>
+    <string name="ar_long_text_12">🎉 مكافأة الدعوة</string>
+    <string name="currentReferrals">currentReferrals: </string>
+    <string name="result"> ,result: </string>
+    <string name="newMilestoneCount"> ,newMilestoneCount: </string>
+    <string name="CONST_NUMBER"> ,CONST_NUMBER: </string>
+    <string name="ar_long_text_13">لقد وصل أصدقائك إلى </string>
+    <string name="ar_long_text_14">لقد وصل أصدقائك </string>
+    <string name="ar_text_5_4"> لكم </string>
+    <string name="ar_text_7_1"> عليكم </string>
+    <string name="delete_2">لا يمكن الحذف</string>
+    <string name="amountEditTextrequestFocus">amountEditText.requestFocus()</string>
+    <string name="SHA256">SHA-256</string>
+    <string name="ar_long_text_15">المستخدم غير مسجل الدخول</string>
+    <string name="string__1">\\.</string>
+    <string name="yyyyMMdd_HHmmss">yyyy-MM-dd HH:mm:ss</string>
+    <string name="yS3O5hZpp9Yjb7cCAm90OQy934r2">yS3O5hZpp9Yjb7cCAm90OQy934r2</string>
+    <string name="ar_long_text_16">جاري عرض الإعلان...</string>
+    <string name="ar_long_text_17">تم استيراد بيانات الترخيص من Firestore: </string>
+    <string name="salah22appgmailcom">salah22app@gmail.com</string>
+    <string name="ar_long_text_18">لا توجد عملات نشطة</string>
+    <string name="ar_text_3">نعم</string>
+    <string name="ar_long_text_19">لا يوجد اتصال بالإنترنت</string>
+    <string name="error">خطأ في الاتصال بالخادم</string>
+    <string name="ar_long_text_20">تطبيق دفتر اليوميات</string>
+    <string name="ar_long_text_21">ادارات مالية يومية</string>
+    <string name="ar_text_10_1">تعز، اليمن</string>
+    <string name="string_967_734_249_712">+967 734 249 712</string>
+    <string name="ar_text_5_5">عملاء</string>
+    <string name="ar_text_6_1">موردين</string>
+    <string name="yyyyMMdd_hhmmss_a_z">yyyy-MM-dd hh:mm:ss a z</string>
+    <string name="ar_text_6_2">مبيعات</string>
+    <string name="ar_long_text_22">تم استيفاء الحصة اليومية</string>
+    <string name="account_6">لقد استهلكت حصتك المجانية من العمليات لهذا اليوم. للحصول على عدد غير محدود من العمليات، يرجى ترقية حسابك.</string>
+    <string name="ar_long_text_23">شراء التطبيق الآن</string>
+    <string name="ar_text_6_3">لاحقاً</string>
+    <string name="applicationpdf">application/pdf</string>
+    <string name="because_local_status_is"> because local status is </string>
+    <string name="isDefaultFromFirestore">isDefaultFromFirestore: </string>
+    <string name="texthtml_charsetutf8">text/html; charset=utf-8</string>
+    <string name="Error">Error: </string>
+    <string name="ar_text_5_6">عليكم</string>
+    <string name="ar_text_3_1">لكم</string>
+    <string name="ar_text_8_2">العملة: </string>
+    <string name="ar_long_text_24">مدين (عليك)</string>
+    <string name="ar_text_9_2">دائن (له)</string>
+    <string name="ar_text_5_7">الشهر</string>
+    <string name="ar_long_text_25">صافي الحركة</string>
+    <string name="ar_long_text_26">الرصيد النهائي</string>
+    <string name="startDate"> startDate </string>
+    <string name="endDate"> endDate </string>
+    <string name="ar_text_10_2">نوع الرصيد</string>
+    <string name="ar_long_text_27">تاريخ آخر حركة</string>
+    <string name="ar_long_text_28">الرصيد التراكمي</string>
+    <string name="ar_long_text_29">جاري استيراد العملات...</string>
+    <string name="localCurrencyId">localCurrencyId: </string>
+    <string name="ar_long_text_30">جاري استيراد العمليات...</string>
+    <string name="account_7">جاري استيراد انواع الحسابات المخصصة...</string>
+    <string name="Restore_from_Firestore_failed">Restore from Firestore failed</string>
+    <string name="local_1">الحساب غير موجود محلياً: </string>
+    <string name="Failed_to_check_user_rewards">Failed to check user rewards</string>
+    <string name="Transaction_missing_ownerUID_skipping_sync_ID">Transaction missing ownerUID, skipping sync. ID: </string>
+    <string name="Parent_account_not_synced_skipping_transaction_Acc">Parent account not synced, skipping transaction. Account ID: </string>
+    <string name="smsto">smsto:</string>
+    <string name="ar_long_text_31">فشل إنشاء التقرير</string>
+    <string name="Current_UID">Current UID = </string>
+    <string name="ownerUID">, ownerUID = </string>
+    <string name="delete_3">لا توجد عمليات للحذف لهذا الـ ownerUID</string>
+    <string name="error_1">خطأ في الاستعلام: </string>
+    <string name="account_8">حساب مميز</string>
+    <string name="account_9">حساب مجاني</string>
+    <string name="ar_long_text_32">رمز المصادقة غير صالح</string>
+    <string name="login_2">فشل تسجيل الدخول بـ Google</string>
+    <string name="login_3">فشل تسجيل الدخول بـ Google: </string>
+    <string name="ar_long_text_33">فشل في إنشاء بيانات المستخدم.</string>
+    <string name="login_4">فشل في تحديث بيانات تسجيل الدخول.</string>
+    <string name="Bearer">Bearer </string>
+    <string name="ar_long_text_34">إرسال الإشعار للجميع</string>
+    <string name="ar_long_text_35">الرابط المستلم: </string>
+    <string name="ar_long_text_36">كود الدعوة: </string>
+    <string name="ar_long_text_37">تم استقبال دعوة من: </string>
+    <string name="daftree_databasewal">daftree_database-wal</string>
+    <string name="daftree_databaseshm">daftree_database-shm</string>
+    <string name="ar_long_text_38">فشل تحديد العملة، سيتم استخدام الافتراضية.</string>
+    <string name="ar_long_text_39">الموقع غير متاح، سيتم استخدام العملة الافتراضية.</string>
+    <string name="cancel_2">المستخدم غير مسجل دخوله، إلغاء المزامنة</string>
+    <string name="Error_in_addDefaultData">Error in addDefaultData: </string>
+    <string name="DeviceLimitExceeded">DeviceLimitExceeded: </string>
+    <string name="add">تم إضافة الجهاز بنجاح</string>
+    <string name="ar_long_text_40">أنت مسجل مسبقاً ولا يمكنك استخدام رابط الدعوة للحصول على النقاط.</string>
+    <string name="error_2">خطأ</string>
+    <string name="User_listen_failed">User listen failed</string>
+    <string name="ar_long_text_41">تم مسح بيانات الإصدارات للاختبار</string>
+    <string name="ar_text_9_3">دعوة صديق</string>
+    <string name="ar_long_text_42">فشل النسخ الاحتياطي: </string>
+    <string name="ar_text_5_8">تحذير</string>
+    <string name="password">يرجى إدخال كلمة المرور</string>
+    <string name="currency_1"> currency </string>
+    <string name="applicationxsqlite3">application/x-sqlite3</string>
+    <string name="ar_long_text_43">لا توجد عمليات للعملات الأخرى</string>
+    <string name="hppdaftreewebapp">hpp-daftree.web.app</string>
+    <string name="YYYYMM">YYYY-MM</string>
+    <string name="ar_long_text_44">عملة غير صالحة، يرجى الاختيار من القائمة.</string>
+    <string name="account_10">يرجى اختيار حساب صحيح</string>
+    <string name="ar_text_7_2">مشتريات</string>
+    <string name="ar_long_text_45">قيمة مبيعات</string>
+    <string name="ar_long_text_46">قيمة مشتريات</string>
+    <string name="ar_long_text_47">دفعة نقدية من مبيعات</string>
+    <string name="ar_long_text_48">دفعة نقدية من مشتريات</string>
+    <string name="save_2">تم حفظ الفاتورة بنجاح</string>
+    <string name="ar_long_text_49">عملة غير صالحة</string>
+    <string name="open">لا يوجد تطبيق لفتح ملفات PDF</string>
+
+    <string name="error_access_user_doc">"فشل الوصول لمستند المستخدم: "</string>
+    <string name="error_create_user">"فشل إنشاء مستند المستخدم: "</string>
+    <string name="bill_not_found">لم يتم العثور على الفاتورة</string>
+    <string name="confirm_delete_invoice">هل أنت متأكد من حذف هذه الفاتورة وكل العمليات المرتبطة بها؟</string>
+    <string name="success_delete_invoice">تم حذف الفاتورة</string>
+    <string name="error_generating_report">لا يمكن إنشاء هذا التقرير، تأكد من اختيار حساب صحيح.</string>
+    <string name="failed_gen_report">"فشل إنشاء التقرير: "</string>
+
+    <string name="login_password_renter_hint">إهادة كلمة المرور</string>
+
+
+    <string name="welcome_text">مرحبًا بك في تطبيق</string>
+    <string name="or_text">أو</string>
+    <string name="agreement_text">بمجرد التسجيل، فإنك توافق على  <font color="#FFFF8A65"><b>شروط الاستخدام</b></font> <font color="#FFFF8A65"><b>وسياسة الخصوصيةً</b></font></string>
+    <string name="terms_cond"><font color="#FFFF8A65"><b>شروط الاستخدام</b></font></string>
+    <string name="privacy_cond"><font color="#FFFF8A65"><b>وسياسة الخصوصية</b></font></string>
+
+    <string name="login_with_email">تسجيل الدخول بالبريد الإلكتروني</string>
+
+    <string name="email_hint">البريد الإلكتروني</string>
+    <string name="password_hint">كلمة المرور</string>
+    <string name="forgot_password">نسيت كلمة المرور؟</string>
+
+    <string name="no_account">ليس لديك حساب؟ <font color="#006492"><b>أنشئ حساباً</b></font></string>
+    <string name="name_hint">الاسم الكامل</string>
+    <string name="password_renter_hint">تأكيد كلمة المرور</string>
+    <string name="already_have_account">لديك حساب؟ تسجيل الدخول</string>
+
+    <!-- Lock Screen Form -->
+    <string name="lock_title">التطبيق مقفل</string>
+    <string name="enter_button">دخــــول</string>
+    <string name="change_password">تغيير كلمة المرور</string>
+    <string name="forgot_password_lock">نسيت كلمة المرور؟</string>
+
+    <!-- Dialogs and Messages -->
+    <string name="currency_setup_title">إعداد العملة الافتراضية</string>
+    <string name="currency_setup_message">هل تريد استخدام عملة بلدك كعملة افتراضية؟ يتطلب هذا تفعيل إذن تحديد الموقع. يمكنك تغييرها لاحقاً من شاشة العملات.</string>
+    <string name="use_location">نعم، استخدم موقعي</string>
+    <string name="skip_location">لا، شكراً</string>
+    <string name="error_password_mismatch">كلمة المرور غير متطابقة</string>
+    <string name="error_add_device_">خطأ في إضافة الجهاز: %s</string>
+    <string name="lock_error_empty">يرجى إدخال كلمة المرور</string>
+    <string name="lock_error_incorrect">كلمة المرور غير صحيحة</string>
+    <string name="change_password_title">تغيير كلمة المرور</string>
+    <string name="change_password_confirm">تأكيد التغيير</string>
+    <string name="change_password_cancel">إلغاء</string>
+    <string name="change_password_success">تم تغيير كلمة المرور بنجاح</string>
+    <string name="change_password_error_fields">يرجى ملء جميع الحقول</string>
+    <string name="change_password_error_mismatch">كلمة المرور الجديدة غير متطابقة</string>
+    <string name="change_password_error_old_incorrect">كلمة المرور القديمة غير صحيحة</string>
+    <string name="forgot_password_lock_title">نسيت كلمة المرور؟</string>
+    <string name="forgot_password_lock_message">سيتم الآن محاولة رفع ملف نصي يحتوي على كلمة المرور إلى حسابك في جوجل درايف. هل تريد المتابعة؟</string>
+    <string name="forgot_password_lock_yes">نعم، متابعة</string>
+    <string name="forgot_password_lock_cancel">إلغاء</string>
+    <string name="password_upload_success">تم رفع كلمة المرور إلى جوجل درايف بنجاح</string>
+    <string name="password_upload_failed">فشل رفع كلمة المرور</string>
+
+    <!-- From GoogleAuthHelper and other logics -->
+    <string name="no_internet">لا يوجد اتصال بالإنترنت</string>
+    <string name="invalid_token">رمز المصادقة غير صالح</string>
+    <string name="auth_failure">فشل المصادقة مع Firebase</string>
+    <string name="user_data_failure">فشل في التحقق من بيانات المستخدم</string>
+    <string name="create_user_failure">فشل في إنشاء بيانات المستخدم</string>
+    <string name="update_login_failure">فشل في تحديث بيانات تسجيل الدخول</string>
+    <string name="delete_account">حذف الحساب</string>
+    <string name="logout_succes">تم تسجيل الخروج</string>
+    <string name="referral_already_registered2">أنت مسجل مسبقاً! ولا يمكنك استخدام رابط الدعوة للحصول على النقاط ,\n ويمكنك دعوة اصدقائك لكسب نقاط مجانية ومكافئات.</string>
+    <string name="about_referral">معلومات عن نظام الدعوة</string>
+    <string name="about_referral_message">رابط الدعوة مخصص للمستخدمين الجدد فقط. \nيمكنك مشاركة الرابط مع أصدقائك لتحصل على مكافآت عندما يستخدمون رابط دعوتك للاشتراك بالتطبيق.</string>
+    <string name="premium_plan">نسخة مدفوعة</string>
+    <string name="free_plan">نسخة مجانية</string>
+    <string name="language_selection_warning1" translatable="false">تنبيه هام: سيتم إعداد العملات وأنواع الحسابات الافتراضية بناءً على اللغة التي تختارها الآن. هذا الإعداد يتم لمرة واحدة فقط عند إنشاء حسابك.\n<b>Important:</b> Default currencies and account types will be set based on the language you choose now. This setup is done only once when creating your account.    \n\n<b>Importante:</b> Las monedas y los tipos de cuenta predeterminados se configurarán según el idioma que elijas ahora. Esta configuración se realiza solo una vez al crear tu cuenta.\n</string>
+    <string name="continue_button">متابعة</string>
+    <!--    <string name="language_selection_warning"><b>تنبيه هام:</b>-->
+    <!--        سيتم إعداد العملات وأنواع الحسابات الافتراضية بناءً على اللغة التي تختارها الآن. هذا الإعداد يتم لمرة واحدة فقط عند إنشاء حسابك.\n\n<b>Important:</b> Default currencies and account types will be set based on the language you choose now. This setup is done only once when creating your account.    \n\n-->
+    <!--        <b>Importante:</b> Las monedas y los tipos de cuenta predeterminados se configurarán según el idioma que elijas ahora. Esta configuración se realiza solo una vez al crear tu cuenta.\n></string>-->
+
+    <!--    <string name="language_selection_warning">-->
+    <!--    <![CDATA[-->
+    <!--<b><font color="#FF0000">تنبيه هام</font></b>: لإضافة عملة بلدك أوتوماتيكيًا قم بتفعيل الموقع الجغرافي عندما يطلب منك التطبيق التفعيل.\nسيتم إعداد العملات وأنواع الحسابات الافتراضية بناءً على اللغة التي تختارها الآن.\n\n-->
+    <!--<b><font color="#FF0000">Important</font></b>: To add your country\'s currency automatically, enable location services when the app asks you to activate it.\nDefault currencies and account types will be set based on the language you choose now.\n\n-->
+    <!--<b><font color="#FF0000">Importante</font></b>: Para agregar automáticamente la moneda de tu país, habilita los servicios de ubicación cuando la aplicación te lo solicite.\nLas monedas y los tipos de cuenta predeterminados se configurarán según el idioma que elijas ahora.\n\n-->
+    <!--<b><font color="#FF0000">Avertissement important</font></b>: Pour ajouter automatiquement la devise de votre pays, activez les services de localisation lorsque l\'application vous le demande.\nLes devises et types de comptes par défaut seront configurés en fonction de la langue que vous choisissez maintenant.-->
+    <!--    ]]>-->
+    <!--</string>-->
+
+    <string name="language_selection_warning" translatable="false">
+    <![CDATA[
+<b><font color="#FF0000">تنبيه هام</font></b>: لإضافة عملة بلدك أوتوماتيكيًا قم بتفعيل الموقع الجغرافي عندما يطلب منك التطبيق التفعيل.\nسيتم إعداد العملات وأنواع الحسابات الافتراضية بناءً على اللغة التي تختارها الآن.\n\n
+<b><font color="#FF0000">Important</font></b>: To add your country\'s currency automatically, enable location services when the app asks you to activate it.\nDefault currencies and account types will be set based on the language you choose now.\n\n
+<b><font color="#FF0000">Importante</font></b>: Para agregar automáticamente la moneda de tu país, habilita los servicios de ubicación cuando la aplicación te lo solicite.\nLas monedas y los tipos de cuenta predeterminados se configurarán según el idioma que elijas ahora.\n\n
+<b><font color="#FF0000">Avertissement important</font></b>: Pour ajouter automatiquement la devise de votre pays, activez les services de localisation lorsque l\'application vous le demande.\nLes devises et types de comptes par défaut seront configurés en fonction de la langue que vous choisissez maintenant.
+    ]]>
+</string>
+
+    <string name="set_currency">تحديد العملة </string>
+    <string name="currency_hint">العملات</string>
+    <string name="set_date">"تحديد التاريخ "</string>
+    <string name="report_type_title">نوع التقرير</string>
+    <string name="radio_total_balance">إجمالي الأرصدة لحساب فردي</string>
+    <string name="radio_detailed_movement">تفاصيل جميع المبالغ لحساب فردي</string>
+    <string name="radio_monthly_summary">إجمالي المبالغ شهرياً لحساب فردي</string>
+    <string name="radio_total_balance_by_account_type">إجمالي الأرصدة حسب تصنيف الحساب</string>
+    <string name="radio_detailed_movement_by_account_type">تفاصيل جميع المبالغ حسب تصنيف الحساب</string>
+    <string name="radio_monthly_summary_by_account_type">إجمالي المبالغ شهرياً حسب تصنيف الحساب</string>
+    <string name="button_generate_pdf">إنشاء تقرير PDF</string>
+    <string name="report_title_monthly_account_summary">كشف حساب شهري</string>
+    <string name="report_title_consolidated_movement">كشف حركة مجمع</string>
+    <string name="report_title_consolidated_balances">ملخص أرصدة الحسابات</string>
+
+
+    <string name="report_title_multi_currency_statement">كشف حساب متعدد العملات</string>
+
+    <string name="report_title_monthly_summary_by_type">الحركة الشهرية الإجمالية</string>
+    <string name="report_label_account">الحساب</string>
+    <string name="report_label_account_type">نوع الحساب</string>
+    <string name="report_label_all_currencies">كل العملات</string>
+    <string name="report_label_by_currency">بعملة</string>
+    <string name="report_label_period_from">الفترة من</string>
+    <string name="report_label_period_to">إلى</string>
+    <string name="report_label_all_periods">لكامل الفترات</string>
+    <string name="report_label_previous_balance">الرصيد السابق</string>
+
+    <string name="header_month">الشهر</string>
+    <string name="header_total_debit">إجمالي الصادر (عليه)</string>
+    <string name="header_total_credit">إجمالي الواصل (له)</string>
+    <string name="header_net_movement">صافي الحركة</string>
+    <string name="header_final_balance">الرصيد النهائي</string>
+    <string name="header_date">التاريخ</string>
+    <string name="header_account_name">اسم الحساب</string>
+    <string name="header_details">التفاصيل</string>
+    <string name="header_debit_you">مدين (عليكم)</string>
+    <string name="header_credit_you">دائن (لكم)</string>
+    <string name="header_debit_them">مدين (عليه)</string>
+    <string name="header_credit_them">دائن (له)</string>
+    <string name="header_cumulative_balance">الرصيد التراكمي</string>
+    <string name="header_balance_type">نوع الرصيد</string>
+    <string name="header_balance">الرصيد</string>
+    <string name="header_last_transaction_date">تاريخ آخر حركة</string>
+
+    <string name="summary_totals">الإجماليات</string>
+    <string name="summary_final_balance_on_you">الرصيد النهائي - عليكم</string>
+    <string name="summary_final_balance_for_you">الرصيد النهائي - لكم</string>
+    <string name="summary_final_balance_on_them">الرصيد النهائي - عليهم</string>
+    <string name="summary_final_balance_for_them">الرصيد النهائي - لهم</string>
+    <string name="summary_total_balances_for_type">إجمالي الأرصدة لهذا النوع</string>
+    <string name="balance_type_on_them">عليه</string>
+    <string name="balance_type_for_them">له</string>
+
+    <string name="message_no_transactions_for_account">لا توجد أي عمليات لهذا الحساب بأي عملة.</string>
+    <string name="total_balance_type_for_them">إجمالي الأرصدة لهذا النوع - لهم</string>
+    <string name="total_balance_type_on_them">إجمالي الأرصدة لهذا النوع - عليهم</string>
+    <string name="tv_device_message">يمكنك ربط حسابك بجهازين كحد أقصى. لإضافة جهاز جديد، يجب إزالة أحد الأجهزة الحالية.</string>
+    <string name="devices_licenced">📱 الأجهزة المرتبطة حالياً:</string>
+    <string name="cancel_exit">إلغاء وتسجيل الخروج</string>
+
+    <string name="report_footer_page">صفحة %1$d</string>
+    <string name="report_footer_print_date">تاريخ الطباعة: %1$s </string>
+    <string name="invoce_value">قيمة الفاتورة</string>
+    <string name="amount_pay">المبلغ المدفوع نقدا</string>
+    <string name="remaining_remain">"المبلغ المتبقي: "</string>
+    <string name="success_saving">تم حفظ العملية بنجاح!</string>
+    <string name="sms_share">مشاركة عبر الرسائل</string>
+    <string name="whatsapp_share">مشاركة عبر الواتساب</string>
+    <string name="share_by">مشاركة تأكيد العملية</string>
+    <string name="server_offline">الخادم متوقف</string>
+    <string name="share">مشاركة</string>
+    <string name="welcome_back">مرحبا بعودتك، تمت المزامنة بنجاح!</string>
+    <string name="old_password_hint">كلمة المرور القديمة</string>
+    <string name="new_password_hint">كلمة المرور الجديدة</string>
+    <string name="confirm_password_hint">تأكيد كلمة المرور الجديدة</string>
+    <string name="passwoed_setting">إعداد كلمة المرور</string>
+    <string name="purchase_code_hint">🔑 الكود المميز:</string>
+    <string name="copy_code">📋 نسخ الكود</string>
+    <string name="whatsapp_send_code">📱 واتساب</string>
+    <string name="close">إغلاق</string>
+    <string name="sync_contacts">استعادة البيانات</string>
+    <string name="sync_data">استعادة البيانات</string>
+    <string name="sync_message">جاري استيراد الحسابات...</string>
+    <string name="no_accounts">لا توجد حسابات من هذا النوع</string>
+    <string name="all">" الكل"</string>
+    <string name="all_move_by_account_type">"كشف حركة لنوع الحساب: "</string>
+    <string name="login_with_facebook">تسجيل الدخول بحساب Facebook</string>
+    <string name="facebook_login_success">تم تسجيل الدخول بحساب فيسبوك بنجاح</string>
+    <!--    <string name="facebook_login_failed">فشل تسجيل الدخول بحساب فيسبوك</string>-->
+    <string name="connecting_facebook">جاري الاتصال بفيسبوك...</string>
+    <string name="authenticating_facebook">جاري المصادقة مع فيسبوك...</string>
+    <string name="loading_user_data">جاري تحميل بيانات المستخدم...</string>
+    <string name="registration_success">🎉 تم التسجيل بنجاح!</string>
+    <string name="registration_success_message">تم الانتهاء من إعدادات تكوين الحساب بنجاح.\n\nيمكنك الآن البدء في استخدام التطبيق.</string>
+    <!--    <string name="login_with_facebook">تسجيل الدخول بحساب فيسبوك</string>-->
+    <!--    <string name="facebook_login_success">تم تسجيل الدخول بحساب فيسبوك بنجاح</string>-->
+    <string name="facebook_login_failed">فشل تسجيل الدخول بحساب فيسبوك</string>
+    <string name="facebook_login_canceled">تم إلغاء تسجيل الدخول عبر فيسبوك</string>
+    <string name="creating_account">جاري إنشاء الحساب...</string>
+    <string name="creating_system_account">جاري إنشاء الحساب في النظام...</string>
+    <string name="sending_verification">جاري إرسال رسالة التحقق...</string>
+    <string name="saving_user_data">جاري حفظ بيانات المستخدم...</string>
+    <string name="updating_profile">جاري تحديث الملف الشخصي...</string>
+    <string name="preparing_account">جاري إعداد حسابك...</string>
+    <string name="preparing_basic_data">جاري تحضير البيانات الأساسية...</string>
+    <string name="checking_location_permission">جاري التحقق من صلاحيات الموقع...</string>
+    <string name="detecting_local_currency">جاري تحديد العملة المحلية...</string>
+    <string name="requesting_location_permission">جاري طلب صلاحية الموقع...</string>
+    <string name="account_setup_complete">تم الانتهاء من إعداد الحساب</string>
+    <string name="start_using_app">يمكنك الآن البدء في استخدام التطبيق</string>
+    <string name="facebook_app_id" translatable="false">1310377330875463</string>
+    <string name="facebook_client_token" translatable="false">717ac2de83fe9ce29823d0e9835358a8</string>
+    <string name="fb_login_protocol_scheme" translatable="false">fbYOUR_APP_ID</string>
+
+
+    <string name="update_app_message">سيتم توجيهك إلى صفحة التحديث على متجر UpToDown. هل تريد المتابعة؟</string>
+    <string name="report_label_currency">العملة</string>
+    <string name="report_label_all_accounts">كل الحسابات</string>
+    <string name="report_label_all_accounts_types">كل أنواع الحسابات</string>
+    <string name="report_label_period">الفترة</string>
+    <string name="report_label_from">من</string>
+    <string name="report_label_to">إلى</string>
+    <string name="report_label_month">الشهر</string>
+    <string name="report_label_debit">مدين (عليه)</string>
+    <string name="report_label_credit">دائن (له)</string>
+    <string name="report_label_net_movement">صافي الحركة</string>
+    <string name="report_label_final_balance">الرصيد النهائي</string>
+    <string name="report_label_date">التاريخ</string>
+    <string name="report_label_details">التفاصيل</string>
+    <string name="report_label_balance">الرصيد</string>
+    <string name="report_label_cumulative_balance">الرصيد التراكمي</string>
+    <string name="report_label_totals">الإجماليات</string>
+    <string name="report_label_final_balance_them">الرصيد النهائي - عليهم</string>
+    <string name="report_label_final_balance_you">الرصيد النهائي - لهم</string>
+    <string name="report_label_balance_type">نوع الرصيد</string>
+    <string name="report_label_last_transaction_date">تاريخ آخر حركة</string>
+    <string name="report_label_account_name">اسم الحساب</string>
+
+    <string name="report_balance_type_them">عليه</string>
+    <string name="report_balance_type_you">له</string>
+    <string name="report_error_generating">خطأ في توليد التقرير</string>
+    <string name="report_print_date">تاريخ الطباعة</string>
+    <string name="report_page">صفحة</string>
+    <string name="use_biometric">استخدم بصمتك للمتابعة</string>
+    <string name="referral_reward_title">🎉 مكافأة الدعوة</string>
+    <string name="referral_reward_message">حصلت على %1$d نقاط جديدة بفضل دخول مستخدم جديد بواسطة رابط دعوتك الخاص!</string>
+    <string name="referral_reward_bonus_message">🎁 مكافأة جديدة! لقد وصلت إلى %1$d صديقاً. شكراً لك، حصلت على %2$d عملية إضافية.</string>
+    <string name="referral_reward_bonus_points">قم بدعوة أصدقاء أكثر لتحصل على النسخة الكاملة مجاناً.</string>
+
+    <string name="warning_title">تحذير</string>
+    <string name="fingerprint_not_supported">الهاتف لا يدعم القفل بالبصمة</string>
+    <string name="fingerprint_unavailable">البصمة غير متوفرة حالياً</string>
+    <string name="fingerprint_not_enrolled">لم يتم تسجيل أي بصمة. يرجى تسجيل بصمة في إعدادات الهاتف.</string>
+    <string name="enable_password_first">يجب تفعيل قفل التطبيق أولاً قبل استخدام البصمة. هل تريد تعيين كلمة مرور الآن؟</string>
+    <string name="password_required">يرجى إدخال كلمة المرور</string>
+    <string name="password_not_match">كلمة المرور غير متطابقة</string>
+    <string name="password_saved_success">تم حفظ كلمة المرور بنجاح</string>
+    <string name="password_saved_failed">لم يتم حفظ كلمة المرور بنجاح</string>
+    <string name="biometric_disabled">تم إلغاء قفل البصمة</string>
+    <string name="confirm_delete_message">هذا الحساب لديه ( %1$s ) عمليات مرتبطة به. هل أنت متأكد من حذفه وحذف كل عملياته نهائيًا ؟</string>
+    <string name="connecting_google">جاري الاتصال بجوجل...</string>
+    <string name="sync_title">فشل المزامنة</string>
+    <string name="error_sync_message">حدث خطأ أثناء استعادة البيانات:\n%1$s</string>
+    <string name="sync_start">جاري استيراد البيانات، يرجى الانتظار...</string>
+    <string name="sync_finish">تم بنجاح استيراد   %1$s   حساب و  %2$s  عملية.</string>
+    <string name="fail_read_user_data">فشل الوصول لبيانات المستخدم.</string>
+    <string name="device_unlecinced">الجهاز الحالي غير مرخص.</string>
+    <string name="checking_device_license">فحص ترخيص الجهاز......</string>
+    <string name="user_remove">\n\nلقد قمت بحذف حسابك من قبل ولإعادة التفعيل يرجى التواصل مع مسئول التطبيق</string>
+    <string name="user_remove_tit">تنبيه!</string>
+    <string name="server_stopped">الخادم متوقف</string>
+    <string name="server_running">الخادم يعمل</string>
+    <string name="stop_server">الخادم متوقف</string>
+    <string name="server_error">خطأ في الخادم</string>
+    <string name="facebook_auth_failed">فشل في تسجيل الدخول</string>
+    <string name="guest_text">المتابعة بدون حساب</string>
+    <string name="zero_balance">مرحباً  %1$s ، ليس هناك رصيد حالي بعملة  ( %2$s)\n</string>
+    <string name="final_sms_balance">" مرحباً  %1$s ، رصيدكم الحالي لدينا بعملة (  %2$s)\n هو  %3$s    %4$s\n"</string>
+    <string name="guest_warning">لم تسجّل الدخول بعد! سجّل دخولك الآن لحماية بياناتك المالية من الفقدان.</string>
+    <string name="menu_login">تسجيل الدخول</string>
+    <string name="version_text">%1$s الإصدار - %2$s</string>
+    <string name="convert_guest_to_official">تحويل الحساب إلى رسمي</string>
+    <string name="converting_guest_account">جاري تحويل الحساب إلى رسمي…</string>
+    <string name="conversion_success">تم تحويل الحساب إلى رسمي بنجاح</string>
+    <string name="conversion_failed">فشل في تحويل الحساب إلى رسمي</string>
+    <string name="register_guest_mode">تسجيل حساب رسمي</string>
+    <string name="create_official_account">إنشاء حساب رسمي</string>
+    <string name="official_account_message">أنشئ حساباً رسمياً للاستمتاع بجميع المزايا</string>
+    <string name="guest_mode_warning">أنت تستخدم التطبيق كضيف. سجّل حساباً رسمياً لحفظ بياناتك</string>
+    <string name="check_regestiration_account">جاري التحقق من الحساب...</string>
+    <string name="preparing_guest_account">جاري إعداد حساب الضيف…</string>
+    <string name="creating_guest_account">جاري تهيئة التطبيق…</string>
+    <string name="setting_up_guest_data">جاري إعداد البيانات الأساسية…</string>
+    <string name="adding_default_currency">جاري استخدام العملة الافتراضية...</string>
+    <string name="update_available_title">تحديث جديد %s متوفر</string>
+    <string name="update_available_message">يوجد تحديث جديد للتطبيق يحتوي على تحسينات وإصلاحات . ننصح بتحديث التطبيق للحصول على أفضل تجربة.</string>
+    <string name="update_now">تحديث الآن</string>
+    <string name="remind_later">تذكير لاحق</string>
+
+        <string name="device_identification_error">خطأ في تعريف الجهاز</string>
+         <string name="device_add_failed">فشل في إضافة الجهاز</string>
+        <string name="retry">إعادة المحاولة</string>
+        <string name="logout_cancelled">تم إلغاء تسجيل الدخول.</string>
+        <string name="guest_account_created">تم إنشاء حساب الضيف بنجاح: %s</string>
+        <string name="data_setup_error">خطأ في إعداد البيانات</string>
+          <string name="connection_issue">مشكلة في الاتصال</string>
+        <string name="sync_connection_error">حدثت مشكلة في الاتصال أثناء المزامنة. سيتم استخدام البيانات المحلية.</string>
+
+        <string name="skip_duplicate_currency">تخطي عملة مكررة: %s</string>
+        <string name="new_currency_added">تم إضافة عملة جديدة: %s</string>
+        <string name="skip_existing_currency_by_name">تخطي عملة موجودة مسبقاً بالاسم: %s</string>
+        <string name="skip_existing_currency">تخطي عملة موجودة مسبقاً: %s</string>
+        <string name="currency_transaction_error">خطأ في معاملة العملات</string>
+    <string name="last_update_using">أنت تستخدم أحدث إصدار من التطبيق</string>
+    <string name="for_you">" لك "</string>
+    <string name="on_you">" عليك "</string>
+    <string name="amonts">" مبلغ وقدره "</string>
+    <string name="fianal_remain">"الرصيد المتبقي "</string>
+    <string name="preper_guest_account">جاري تهيئة التطبيق ....</string>
+    <string name="for_him">له</string>
+    <string name="on_them">عليه</string>
+
+
+</resources>

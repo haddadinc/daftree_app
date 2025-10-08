@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حذف الحساب - دفتر اليوميات (Expense Tracker)</title>
+    <link rel="icon" href="https://img.utdstc.com/icon/53e/8cc/53e8cc3c7661ad0765e9f61ce1af48b42af393d554117f0d1f95d67017ec4242" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #4361ee;
+            --danger-color: #e74c3c;
+            --secondary-color: #6c757d;
+            --success-color: #2ecc71;
+            --warning-color: #f39c12;
+            --light-color: #f8f9fa;
+            --dark-color: #343a40;
+            --background-color: #f5f8fa;
+            --card-background: #ffffff;
+            --text-color: #333333;
+            --border-radius: 12px;
+            --box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+        }
+
+        [dir="rtl"] {
+            --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        [dir="ltr"] {
+            --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-family);
+            line-height: 1.6;
+            background: linear-gradient(135deg, var(--background-color) 0%, #e6f7ff 100%);
+            color: var(--text-color);
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            width: 100%;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: bold;
+            font-size: 24px;
+            color: var(--primary-color);
+        }
+
+        .logo img {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+        }
+
+        .language-selector {
+            position: relative;
+        }
+
+        .language-btn {
+            background: var(--card-background);
+            border: 2px solid var(--primary-color);
+            border-radius: 30px;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            color: var(--primary-color);
+            transition: var(--transition);
+        }
+
+        .language-btn:hover {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        .language-dropdown {
+            position: absolute;
+            top: 100%;
+            right: 0;
+            background: var(--card-background);
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            padding: 10px;
+            margin-top: 5px;
+            min-width: 150px;
+            display: none;
+            z-index: 100;
+        }
+
+        .language-dropdown.show {
+            display: block;
+        }
+
+        .language-option {
+            padding: 10px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border-radius: 6px;
+            transition: var(--transition);
+        }
+
+        .language-option:hover {
+            background: #f0f0f0;
+        }
+
+        .card {
+            background: var(--card-background);
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            padding: 30px;
+            margin-bottom: 30px;
+            width: 100%;
+        }
+
+        h1 {
+            color: var(--danger-color);
+            margin-bottom: 20px;
+            text-align: center;
+            font-size: 28px;
+        }
+
+        .step {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 20px;
+            padding: 15px;
+            border-radius: var(--border-radius);
+            background: #f9f9f9;
+        }
+
+        .step-number {
+            background: var(--primary-color);
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-inline-end: 15px;
+            flex-shrink: 0;
+        }
+
+        .step-content {
+            flex: 1;
+        }
+
+        .warning {
+            background-color: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: var(--border-radius);
+            padding: 20px;
+            margin: 20px 0;
+            color: #856404;
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .warning i {
+            font-size: 24px;
+            color: #ffc107;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 28px;
+            border-radius: 8px;
+            font-weight: bold;
+            text-align: center;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            font-size: 16px;
+        }
+
+        .btn-danger {
+            background-color: var(--danger-color);
+            color: white;
+        }
+
+        .btn-danger:hover {
+            background-color: #c0392b;
+        }
+
+        .btn-secondary {
+            background-color: var(--secondary-color);
+            color: white;
+        }
+
+        .btn-secondary:hover {
+            background-color: #5a6268;
+        }
+
+        .btn-disabled {
+            background-color: #bdc3c7;
+            cursor: not-allowed;
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 25px;
+        }
+
+        .status {
+            padding: 20px;
+            border-radius: var(--border-radius);
+            margin-top: 25px;
+            display: none;
+        }
+
+        .status.success {
+            background-color: #d4edda;
+            border: 1px solid #c3e6cb;
+            color: #155724;
+            display: block;
+        }
+
+        .status.error {
+            background-color: #f8d7da;
+            border: 1px solid #f5c6cb;
+            color: #721c24;
+            display: block;
+        }
+
+        .status.info {
+            background-color: #d1ecf1;
+            border: 1px solid #bee5eb;
+            color: #0c5460;
+            display: block;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: var(--secondary-color);
+            font-size: 14px;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .progress-bar {
+            height: 6px;
+            background: #e0e0e0;
+            border-radius: 3px;
+            overflow: hidden;
+            margin: 15px 0;
+            display: none;
+        }
+
+        .progress-bar-inner {
+            height: 100%;
+            background: var(--primary-color);
+            border-radius: 3px;
+            width: 0%;
+            transition: width 0.5s ease;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        .login-providers {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .provider-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background: white;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .provider-btn:hover {
+            background: #f5f5f5;
+        }
+
+        .provider-btn i {
+            font-size: 18px;
+        }
+
+        .facebook-btn {
+            color: #1877F2;
+            border-color: #1877F2;
+        }
+
+        .google-btn {
+            color: #DB4437;
+            border-color: #DB4437;
+        }
+
+        .microsoft-btn {
+            color: #0078D7;
+            border-color: #0078D7;
+        }
+
+        @media (max-width: 768px) {
+            .card {
+                padding: 20px;
+            }
+            
+            .action-buttons {
+                flex-direction: column;
+            }
+            
+            .btn {
+                width: 100%;
+            }
+            
+            .header {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+    
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">
+                <img src="https://img.utdstc.com/icon/53e/8cc/53e8cc3c7661ad0765e9f61ce1af48b42af393d554117f0d1f95d67017ec4242" alt="تطبيق دفتر اليوميات">
+                <span data-translate="app_name">دفتر اليوميات (Expense Tracker)</span>
+            </div>
+            
+            <div class="language-selector">
+                <button class="language-btn" id="languageBtn">
+                    <i class="fas fa-globe"></i>
+                    <span id="currentLanguage">العربية</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="language-dropdown" id="languageDropdown">
+                    <div class="language-option" data-lang="ar">
+                        <span>العربية</span>
+                    </div>
+                    <div class="language-option" data-lang="en">
+                        <span>English</span>
+                    </div>
+                    <div class="language-option" data-lang="es">
+                        <span>Español</span>
+                    </div>
+                    <div class="language-option" data-lang="fr">
+                        <span>Français</span>
+                    </div>
+                    <div class="language-option" data-lang="de">
+                        <span>Deutsch</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h1 data-translate="delete_account">حذف حساب التطبيق</h1>
+            
+            <div id="loginSection">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <p data-translate="step1">يجب عليك تسجيل الدخول أولاً لتتمكن من حذف حسابك. اختر طريقة التسجيل التي استخدمتها سابقاً:</p>
+                        <div class="login-providers">
+                            <button class="provider-btn facebook-btn" id="facebookLoginBtn">
+                                <i class="fab fa-facebook"></i>
+                                <span data-translate="login_facebook">تسجيل الدخول عبر فيسبوك</span>
+                            </button>
+                            <button class="provider-btn google-btn" id="googleLoginBtn">
+                                <i class="fab fa-google"></i>
+                                <span data-translate="login_google">تسجيل الدخول عبر جوجل</span>
+                            </button>
+                            <button class="provider-btn microsoft-btn" id="microsoftLoginBtn">
+                                <i class="fab fa-microsoft"></i>
+                                <span data-translate="login_microsoft">تسجيل الدخول عبر مايكروسوفت</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="deleteSection" class="hidden">
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <p data-translate="step2">بعد الحذف، لن تتمكن من استعادة بياناتك مرة أخرى. إذا كنت ترغب في الاحتفاظ ببياناتك، ننصحك بتصديرها قبل المتابعة.</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <p data-translate="step3">سيتم حذف جميع بياناتك بشكل دائم من تطبيقنا، بما في ذلك:</p>
+                        <ul>
+                            <li data-translate="step3_item1">معلومات حسابك في Firebase Authentication</li>
+                            <li data-translate="step3_item2">بياناتك في Firestore (المستخدمين، الحسابات، المعاملات)</li>
+                            <li data-translate="step3_item3">إحصائيات الدعوة والأحداث المرتبطة بك</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="warning">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <div>
+                        <strong data-translate="warning_title">تحذير:</strong>
+                        <span data-translate="warning_text">هذه العملية ستحذف بياناتك بشكل دائم ولا يمكن التراجع عنها. سيتم أيضًا إلغاء ربط حسابك من تطبيقنا.</span>
+                    </div>
+                </div>
+                
+                <div class="action-buttons">
+                    <button class="btn btn-danger" id="deleteBtn" data-translate="delete_my_account">حذف حسابي</button>
+                    <button class="btn btn-secondary" id="logoutBtn" data-translate="logout">تسجيل الخروج</button>
+                </div>
+                
+                <div id="confirmation" class="hidden">
+                    <div class="warning">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <div>
+                            <strong data-translate="confirm_title">تأكيد الحذف:</strong>
+                            <span data-translate="confirm_text">هل أنت متأكد من رغبتك في حذف حسابك؟ لا يمكن التراجع عن هذه العملية.</span>
+                        </div>
+                    </div>
+                    
+                    <div class="action-buttons">
+                        <button class="btn btn-danger" id="confirmDeleteBtn" data-translate="yes_delete">نعم، احذف حسابي</button>
+                        <button class="btn btn-secondary" id="goBackBtn" data-translate="go_back">تراجع</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="progress-bar" id="progressBar">
+                <div class="progress-bar-inner" id="progressBarInner"></div>
+            </div>
+            
+            <div id="status"></div>
+        </div>
+        
+        <div class="footer">
+            <p data-translate="footer">إذا كنت بحاجة إلى مساعدة، يرجى الاتصال بفريق الدعم لدينا على salah22app@gmail.com</p>
+        </div>
+    </div>
+
+    <script>
+        // بيانات تهيئة Firebase
+        const firebaseConfig = {
+            apiKey: "AIzaSyBgO4bAp48v7w1ybCOij9u48bh5wgvhg8c",
+            authDomain: "hpp-daftree.firebaseapp.com",
+            projectId: "hpp-daftree",
+            storageBucket: "hpp-daftree.firebasestorage.app",
+            messagingSenderId: "140194602441",
+            appId: "1:140194602441:web:145aa028dd7c639849dc18",
+            measurementId: "G-5BP1NJEP6D"
+        };
+
+        // التهيئة الأولية - الكشف عن لغة المتصفح
+        const userLang = navigator.language || navigator.userLanguage;
+        const supportedLangs = ['ar', 'en', 'es', 'fr', 'de'];
+        let currentLang = 'ar'; // اللغة الافتراضية
+
+        // الكشف عن لغة المتصفح وتحديد اللغة المناسبة
+        if (supportedLangs.includes(userLang.split('-')[0])) {
+            currentLang = userLang.split('-')[0];
+        }
+
+        // ترجمة النصوص للواجهة
+        const translations = {
+            ar: {
+                app_name: "دفتر اليوميات (Expense Tracker)",
+                delete_account: "حذف حساب التطبيق",
+                step1: "يجب عليك تسجيل الدخول أولاً لتتمكن من حذف حسابك. اختر طريقة التسجيل التي استخدمتها سابقاً:",
+                login_facebook: "تسجيل الدخول عبر فيسبوك",
+                login_google: "تسجيل الدخول عبر جوجل",
+                login_microsoft: "تسجيل الدخول عبر مايكروسوفت",
+                step2: "بعد الحذف، لن تتمكن من استعادة بياناتك مرة أخرى. إذا كنت ترغب في الاحتفاظ ببياناتك، ننصحك بتصديرها قبل المتابعة.",
+                step3: "سيتم حذف جميع بياناتك بشكل دائم من تطبيقنا، بما في ذلك:",
+                step3_item1: "معلومات حسابك في Firebase Authentication",
+                step3_item2: "بياناتك في Firestore (المستخدمين، الحسابات، المعاملات)",
+                step3_item3: "إحصائيات الدعوة والأحداث المرتبطة بك",
+                warning_title: "تحذير:",
+                warning_text: "هذه العملية ستحذف بياناتك بشكل دائم ولا يمكن التراجع عنها. سيتم أيضًا إلغاء ربط حسابك من تطبيقنا.",
+                delete_my_account: "حذف حسابي",
+                logout: "تسجيل الخروج",
+                confirm_title: "تأكيد الحذف:",
+                confirm_text: "هل أنت متأكد من رغبتك في حذف حسابك؟ لا يمكن التراجع عن هذه العملية.",
+                yes_delete: "نعم، احذف حسابي",
+                go_back: "تراجع",
+                deleting: "جاري حذف بياناتك...",
+                delete_success: "تم حذف حسابك بنجاح. شكراً لاستخدامك تطبيقنا.",
+                delete_error: "حدث خطأ أثناء حذف الحساب: ",
+                login_required: "يجب عليك تسجيل الدخول أولاً لتتمكن من حذف حسابك",
+                login_success: "تم تسجيل الدخول بنجاح",
+                login_error: "حدث خطأ أثناء تسجيل الدخول: ",
+                logout_success: "تم تسجيل الخروج بنجاح",
+                footer: "إذا كنت بحاجة إلى مساعدة، يرجى الاتصال بفريق الدعم لدينا على salah22app@gmail.com"
+            },
+            en: {
+                app_name: "Expense Tracker",
+                delete_account: "Delete Account",
+                step1: "You must log in first to delete your account. Choose the login method you used previously:",
+                login_facebook: "Login with Facebook",
+                login_google: "Login with Google",
+                login_microsoft: "Login with Microsoft",
+                step2: "After deletion, you will not be able to recover your data. If you wish to keep your data, we recommend exporting it before proceeding.",
+                step3: "All your data will be permanently deleted from our app, including:",
+                step3_item1: "Your account information in Firebase Authentication",
+                step3_item2: "Your data in Firestore (users, accounts, transactions)",
+                step3_item3: "Referral statistics and events associated with you",
+                warning_title: "Warning:",
+                warning_text: "This process will permanently delete your data and cannot be undone. Your account will also be unlinked from our app.",
+                delete_my_account: "Delete My Account",
+                logout: "Logout",
+                confirm_title: "Confirm Deletion:",
+                confirm_text: "Are you sure you want to delete your account? This action cannot be undone.",
+                yes_delete: "Yes, Delete My Account",
+                go_back: "Go Back",
+                deleting: "Deleting your data...",
+                delete_success: "Your account has been successfully deleted. Thank you for using our app.",
+                delete_error: "An error occurred while deleting the account: ",
+                login_required: "You must log in first to delete your account",
+                login_success: "Logged in successfully",
+                login_error: "An error occurred while logging in: ",
+                logout_success: "Logged out successfully",
+                footer: "If you need assistance, please contact our support team at salah22app@gmail.com"
+            },
+            es: {
+                app_name: "Expense Tracker",
+                delete_account: "Eliminar Cuenta",
+                step1: "Debe iniciar sesión primero para eliminar su cuenta. Elija el método de inicio de sesión que utilizó anteriormente:",
+                login_facebook: "Iniciar sesión con Facebook",
+                login_google: "Iniciar sesión con Google",
+                login_microsoft: "Iniciar sesión con Microsoft",
+                step2: "Después de la eliminación, no podrá recuperar sus datos. Si desea conservar sus datos, le recomendamos exportarlos antes de continuar.",
+                step3: "Todos sus datos se eliminarán permanentemente de nuestra aplicación, incluyendo:",
+                step3_item1: "Su información de cuenta en Firebase Authentication",
+                step3_item2: "Sus datos en Firestore (usuarios, cuentas, transacciones)",
+                step3_item3: "Estadísticas de referidos y eventos asociados con usted",
+                warning_title: "Advertencia:",
+                warning_text: "Este proceso eliminará permanentemente sus datos y no se puede deshacer. Su cuenta también se desvinculará de nuestra aplicación.",
+                delete_my_account: "Eliminar Mi Cuenta",
+                logout: "Cerrar Sesión",
+                confirm_title: "Confirmar Eliminación:",
+                confirm_text: "¿Está seguro de que desea eliminar su cuenta? Esta acción no se puede deshacer.",
+                yes_delete: "Sí, Eliminar Mi Cuenta",
+                go_back: "Volver",
+                deleting: "Eliminando sus datos...",
+                delete_success: "Su cuenta ha sido eliminada exitosamente. Gracias por usar nuestra aplicación.",
+                delete_error: "Ocurrió un error al eliminar la cuenta: ",
+                login_required: "Debe iniciar sesión primero para eliminar su cuenta",
+                login_success: "Inicio de sesión exitoso",
+                login_error: "Ocurrió un error durante el inicio de sesión: ",
+                logout_success: "Sesión cerrada exitosamente",
+                footer: "Si necesita ayuda, por favor contacte a nuestro equipo de soporte en ssalah22app@gmail.com"
+            },
+            fr: {
+                app_name: "Expense Tracker",
+                delete_account: "Supprimer le Compte",
+                step1: "Vous devez d'abord vous connecter pour supprimer votre compte. Choisissez la méthode de connexion que vous avez utilisée précédemment:",
+                login_facebook: "Se connecter avec Facebook",
+                login_google: "Se connecter avec Google",
+                login_microsoft: "Se connecter avec Microsoft",
+                step2: "Après la suppression, vous ne pourrez pas récupérer vos données. Si vous souhaitez conserver vos données, nous vous recommandons de les exporter avant de continuer.",
+                step3: "Toutes vos données seront définitivement supprimées de notre application, y compris:",
+                step3_item1: "Vos informations de compte dans Firebase Authentication",
+                step3_item2: "Vos données dans Firestore (utilisateurs, comptes, transactions)",
+                step3_item3: "Les statistiques de parrainage et les événements vous concernant",
+                warning_title: "Avertissement:",
+                warning_text: "Ce processus supprimera définitivement vos données et ne peut pas être annulé. Votre compte sera également dissocié de notre application.",
+                delete_my_account: "Supprimer Mon Compte",
+                logout: "Déconnexion",
+                confirm_title: "Confirmer la Suppression:",
+                confirm_text: "Êtes-vous sûr de vouloir supprimer votre compte? Cette action ne peut pas être annulée.",
+                yes_delete: "Oui, Supprimer Mon Compte",
+                go_back: "Retour",
+                deleting: "Suppression de vos données...",
+                delete_success: "Votre compte a été supprimé avec succès. Merci d'avoir utilisé notre application.",
+                delete_error: "Une erreur s'est produite lors de la suppression du compte: ",
+                login_required: "Vous devez d'abord vous connecter pour supprimer votre compte",
+                login_success: "Connecté avec succès",
+                login_error: "Une erreur s'est produite lors de la connexion: ",
+                logout_success: "Déconnecté avec succès",
+                footer: "Si vous avez besoin d'aide, veuillez contacter notre équipe de support à salah22app@gmail.com"
+            },
+            de: {
+                app_name: "Expense Tracker",
+                delete_account: "Konto Löschen",
+                step1: "Sie müssen sich zunächst anmelden, um Ihr Konto zu löschen. Wählen Sie die Anmethode, die Sie zuvor verwendet haben:",
+                login_facebook: "Mit Facebook anmelden",
+                login_google: "Mit Google anmelden",
+                login_microsoft: "Mit Microsoft anmelden",
+                step2: "Nach dem Löschen können Sie Ihre Daten nicht wiederherstellen. Wenn Sie Ihre Daten behalten möchten, empfehlen wir Ihnen, sie vor dem Fortfahren zu exportieren.",
+                step3: "Alle Ihre Daten werden dauerhaft aus unserer App gelöscht, einschließlich:",
+                step3_item1: "Ihre Kontoinformationen in Firebase Authentication",
+                step3_item2: "Ihre Daten in Firestore (Benutzer, Konten, Transaktionen)",
+                step3_item3: "Empfehlungsstatistiken und mit Ihnen verbundene Ereignisse",
+                warning_title: "Warnung:",
+                warning_text: "Dieser Prozess löscht Ihre Daten dauerhaft und kann nicht rückgängig gemacht werden. Ihr Konto wird auch von unserer App getrennt.",
+                delete_my_account: "Mein Konto Löschen",
+                logout: "Abmelden",
+                confirm_title: "Löschung Bestätigen:",
+                confirm_text: "Sind Sie sicher, dass Sie Ihr Konto löschen möchten? Diese Aktion kann nicht rückgängig gemacht werden.",
+                yes_delete: "Ja, Mein Konto Löschen",
+                go_back: "Zurück",
+                deleting: "Ihre Daten werden gelöscht...",
+                delete_success: "Ihr Konto wurde erfolgreich gelöscht. Vielen Dank, dass Sie unsere App verwendet haben.",
+                delete_error: "Beim Löschen des Kontos ist ein Fehler aufgetreten: ",
+                login_required: "Sie müssen sich zuerst anmelden, um Ihr Konto zu löschen",
+                login_success: "Erfolgreich angemeldet",
+                login_error: "Bei der Anmeldung ist ein Fehler aufgetreten: ",
+                logout_success: "Erfolgreich abgemeldet",
+                footer: "Wenn Sie Hilfe benötigen, wenden Sie sich bitte an unser Support-Team unter salah22app@gmail.com"
+            }
+        };
+
+        // تهيئة Firebase
+        firebase.initializeApp(firebaseConfig);
+        const auth = firebase.auth();
+        const db = firebase.firestore();
+
+        // عناصر DOM
+        const loginSection = document.getElementById('loginSection');
+        const deleteSection = document.getElementById('deleteSection');
+        const facebookLoginBtn = document.getElementById('facebookLoginBtn');
+        const googleLoginBtn = document.getElementById('googleLoginBtn');
+        const microsoftLoginBtn = document.getElementById('microsoftLoginBtn');
+        const deleteBtn = document.getElementById('deleteBtn');
+        const logoutBtn = document.getElementById('logoutBtn');
+        const confirmation = document.getElementById('confirmation');
+        const confirmDeleteBtn = document.getElementById('confirmDeleteBtn');
+        const goBackBtn = document.getElementById('goBackBtn');
+        const statusDiv = document.getElementById('status');
+        const progressBar = document.getElementById('progressBar');
+        const progressBarInner = document.getElementById('progressBarInner');
+        const languageBtn = document.getElementById('languageBtn');
+        const languageDropdown = document.getElementById('languageDropdown');
+        const currentLanguageElement = document.getElementById('currentLanguage');
+
+        // تطبيق اللغة المحددة
+        function applyLanguage(lang) {
+            currentLang = lang;
+            document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+            document.documentElement.lang = lang;
+            
+            // تحديث النص على زر اللغة
+            const languageNames = {
+                'ar': 'العربية',
+                'en': 'English',
+                'es': 'Español',
+                'fr': 'Français',
+                'de': 'Deutsch'
+            };
+            currentLanguageElement.textContent = languageNames[lang];
+            
+            // ترجمة جميع العناصر
+            document.querySelectorAll('[data-translate]').forEach(element => {
+                const key = element.getAttribute('data-translate');
+                if (translations[lang][key]) {
+                    element.textContent = translations[lang][key];
+                }
+            });
+        }
+
+        // الكشف عن لغة المتصفح وتطبيقها
+        applyLanguage(currentLang);
+
+        // أحداث اللغة
+        languageBtn.addEventListener('click', function(e) {
+            e.stopPropagation();
+            languageDropdown.classList.toggle('show');
+        });
+
+        document.querySelectorAll('.language-option').forEach(option => {
+            option.addEventListener('click', function() {
+                const lang = this.getAttribute('data-lang');
+                applyLanguage(lang);
+                languageDropdown.classList.remove('show');
+            });
+        });
+
+        // إغلاق قائمة اللغة عند النقر خارجها
+        document.addEventListener('click', function(e) {
+            if (!languageBtn.contains(e.target) && !languageDropdown.contains(e.target)) {
+                languageDropdown.classList.remove('show');
+            }
+        });
+
+        // حالة المصادقة
+        auth.onAuthStateChanged(user => {
+            if (user) {
+                // المستخدم مسجل الدخول
+                loginSection.classList.add('hidden');
+                deleteSection.classList.remove('hidden');
+                showStatus(translations[currentLang].login_success, 'success');
+            } else {
+                // المستخدم غير مسجل الدخول
+                loginSection.classList.remove('hidden');
+                deleteSection.classList.add('hidden');
+                showStatus(translations[currentLang].login_required, 'info');
+            }
+        });
+
+        // تسجيل الدخول بفيسبوك
+        facebookLoginBtn.addEventListener('click', () => {
+            const provider = new firebase.auth.FacebookAuthProvider();
+            auth.signInWithPopup(provider)
+                .then(result => {
+                    showStatus(translations[currentLang].login_success, 'success');
+                })
+                .catch(error => {
+                    showStatus(translations[currentLang].login_error + error.message, 'error');
+                });
+        });
+
+        // تسجيل الدخول بجوجل
+        googleLoginBtn.addEventListener('click', () => {
+            const provider = new firebase.auth.GoogleAuthProvider();
+            auth.signInWithPopup(provider)
+                .then(result => {
+                    showStatus(translations[currentLang].login_success, 'success');
+                })
+                .catch(error => {
+                    showStatus(translations[currentLang].login_error + error.message, 'error');
+                });
+        });
+
+        // تسجيل الدخول بمايكروسوفت
+        microsoftLoginBtn.addEventListener('click', () => {
+            const provider = new firebase.auth.OAuthProvider('microsoft.com');
+            auth.signInWithPopup(provider)
+                .then(result => {
+                    showStatus(translations[currentLang].login_success, 'success');
+                })
+                .catch(error => {
+                    showStatus(translations[currentLang].login_error + error.message, 'error');
+                });
+        });
+
+        // تسجيل الخروج
+        logoutBtn.addEventListener('click', () => {
+            auth.signOut()
+                .then(() => {
+                    showStatus(translations[currentLang].logout_success, 'success');
+                })
+                .catch(error => {
+                    showStatus(translations[currentLang].login_error + error.message, 'error');
+                });
+        });
+
+        // طلب الحذف
+        deleteBtn.addEventListener('click', () => {
+            confirmation.classList.remove('hidden');
+            deleteBtn.classList.add('hidden');
+            logoutBtn.classList.add('hidden');
+        });
+
+        // التراجع عن الحذف
+        goBackBtn.addEventListener('click', () => {
+            confirmation.classList.add('hidden');
+            deleteBtn.classList.remove('hidden');
+            logoutBtn.classList.remove('hidden');
+        });
+
+        // تأكيد الحذف
+        confirmDeleteBtn.addEventListener('click', () => {
+            confirmDeleteBtn.classList.add('btn-disabled');
+            confirmDeleteBtn.disabled = true;
+            showStatus(translations[currentLang].deleting, 'info');
+            progressBar.style.display = 'block';
+            progressBarInner.style.width = '30%';
+            
+            const user = auth.currentUser;
+            if (!user) {
+                showStatus(translations[currentLang].login_required, 'error');
+                return;
+            }
+            
+            const userId = user.uid;
+            
+            // 1. حذف بيانات المستخدم من Firestore
+            progressBarInner.style.width = '50%';
+            
+            // حذف وثيقة المستخدم
+            db.collection('users').doc(userId).delete()
+                .then(() => {
+                    progressBarInner.style.width = '70%';
+                    // حذف الإشعارات
+                    return db.collection('referral_notifications').where('targetUid', '==', userId).get()
+                        .then(snapshot => {
+                            const batch = db.batch();
+                            snapshot.forEach(doc => {
+                                batch.delete(doc.ref);
+                            });
+                            return batch.commit();
+                        });
+                })
+                .then(() => {
+                    progressBarInner.style.width = '80%';
+                    // حذف إحصائيات الدعوة
+                    return db.collection('referralStats').doc(userId).delete();
+                })
+                .then(() => {
+                    progressBarInner.style.width = '90%';
+                    // 2. حذف المستخدم من Authentication
+                    return user.delete();
+                })
+                .then(() => {
+                    progressBarInner.style.width = '100%';
+                    showStatus(translations[currentLang].delete_success, 'success');
+                    
+                    // إخفاء أقسام الواجهة
+                    confirmation.classList.add('hidden');
+                    deleteSection.classList.add('hidden');
+                    
+                    // إعادة توجيه بعد نجاح الحذف (اختياري)
+                    setTimeout(() => {
+                        window.close();
+                    }, 3000);
+                })
+                .catch(error => {
+                    showStatus(translations[currentLang].delete_error + error.message, 'error');
+                    confirmDeleteBtn.classList.remove('btn-disabled');
+                    confirmDeleteBtn.disabled = false;
+                    progressBar.style.display = 'none';
+                });
+        });
+
+        // دالة لعرض حالة العملية
+        function showStatus(message, type) {
+            statusDiv.classList.remove('hidden');
+            statusDiv.innerHTML = `<p>${message}</p>`;
+            
+            if (type === 'success') {
+                statusDiv.className = 'status success';
+            } else if (type === 'error') {
+                statusDiv.className = 'status error';
+            } else {
+                statusDiv.className = 'status info';
+            }
+        }
+
+        // معالجة طلبات POST من فيسبوك (لمتطلبات حذف البيانات)
+        async function handleFacebookDeletionRequest(signedRequest) {
+            try {
+                // فك تشفير الطلب الموقع من فيسبوك
+                const data = parseSignedRequest(signedRequest);
+                const userId = data.user_id;
+                
+                // البحث عن المستخدم بواسطة المعرف
+                const userRecord = await auth.getUser(userId);
+                const user = userRecord;
+                
+                if (user) {
+                    // بدء عملية حذف البيانات
+                    const userId = user.uid;
+                    
+                    // حذف وثيقة المستخدم
+                    await db.collection('users').doc(userId).delete();
+                    
+                    // حذف الإشعارات
+                    const notificationsSnapshot = await db.collection('referral_notifications').where('targetUid', '==', userId).get();
+                    const batch = db.batch();
+                    notificationsSnapshot.forEach(doc => {
+                        batch.delete(doc.ref);
+                    });
+                    await batch.commit();
+                    
+                    // حذف إحصائيات الدعوة
+                    await db.collection('referralStats').doc(userId).delete();
+                    
+                    // حذف المستخدم من Authentication
+                    await auth.currentUser.delete();
+                    
+                    // إنشاء رمز تأكيد
+                    const confirmationCode = generateConfirmationCode();
+                    
+                    // إرجاع الاستجابة المتوافقة مع فيسبوك
+                    return {
+                        url: `https://${location.host}/deletion-status?id=${confirmationCode}`,
+                        confirmation_code: confirmationCode
+                    };
+                } else {
+                    throw new Error('User not found');
+                }
+            } catch (error) {
+                console.error('Error handling Facebook deletion:', error);
+                throw error;
+            }
+        }
+
+        // دالة مساعدة لإنشاء رمز تأكيد
+        function generateConfirmationCode() {
+            return Math.random().toString(36).substring(2, 10).toUpperCase();
+        }
+
+        // دالة مساعدة لفك تشفير الطلب الموقع من فيسبوك
+        function parseSignedRequest(signedRequest) {
+            // هنا يجب تنفيذ المنطق لفك تشفير الطلب الموقع من فيسبوك
+            // هذا يتطلب مفتاح تطبيق فيسبوك السري
+            // في البيئة الإنتاجية، يجب تنفيذ هذا على الخادم
+            
+            // للتبسيط، سنعيد كائنًا تجريبيًا
+            return {
+                user_id: '123456789',
+                algorithm: 'HMAC-SHA256',
+                issued_at: Math.floor(Date.now() / 1000)
+            };
+        }
+    </script>
+</body>
+</html>

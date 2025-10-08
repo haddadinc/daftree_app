@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دعوة لاستخدام تطبيق دفتر اليوميات</title>
+    <style>
+        :root {
+            --primary-color: #4ECDC4;
+            --secondary-color: #FF6B6B;
+            --text-color: #333;
+            --light-bg: #f8f9fa;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+            color: var(--text-color);
+        }
+
+        .container {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            max-width: 500px;
+            width: 100%;
+            transition: transform 0.3s ease;
+            position: relative;
+        }
+
+        .container:hover {
+            transform: translateY(-5px);
+        }
+
+        .logo {
+            width: 100px;
+            height: 100px;
+            margin-bottom: 20px;
+            border-radius: 50%;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            font-size: 28px;
+        }
+
+        p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+
+        .reward {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: #fff;
+            padding: 15px;
+            border-radius: 12px;
+            margin: 20px 0;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(78, 205, 196, 0.3);
+        }
+
+        .button {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: #fff;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(78, 205, 196, 0.3);
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 10px 0;
+        }
+
+        .button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(78, 205, 196, 0.4);
+        }
+
+        .button-secondary {
+            background: transparent;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+        }
+
+        .footer {
+            font-size: 12px;
+            color: #8a919c;
+            margin-top: 20px;
+        }
+
+        .countdown {
+            font-size: 14px;
+            color: #666;
+            margin-top: 10px;
+        }
+
+        .language-selector {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            direction: ltr;
+        }
+
+        .language-btn {
+            background: transparent;
+            border: 1px solid #ddd;
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 0 2px;
+            font-size: 12px;
+        }
+
+        .language-btn.active {
+            background-color: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+                margin: 10px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            .button {
+                padding: 12px 25px;
+                font-size: 14px;
+            }
+
+            .language-selector {
+                position: static;
+                margin-bottom: 15px;
+                direction: rtl;
+            }
+        }
+
+        /* Styles for LTR languages */
+        [dir="ltr"] {
+            text-align: left;
+        }
+
+        [dir="ltr"] .language-selector {
+            right: 15px;
+            left: auto;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="language-selector">
+        <button class="language-btn" data-lang="ar">عربي</button>
+        <button class="language-btn" data-lang="en">English</button>
+        <button class="language-btn" data-lang="es">Español</button>
+    </div>
+
+    <img src="https://img.utdstc.com/icon/53e/8cc/53e8cc3c7661ad0765e9f61ce1af48b42af393d554117f0d1f95d67017ec4242" alt="شعار التطبيق" class="logo">
+    <h1 id="title">لقد تمت دعوتك!</h1>
+    <p id="description">صديقك يدعوك لتجربة تطبيق "دفتر اليوميات"، أفضل طريقة لإدارة حساباتك وعملياتك المالية بكل سهولة.</p>
+    <div class="reward" id="reward">
+        🎁 ستحصل على 3 عمليات إضافية كهدية عند التسجيل عبر هذه الدعوة!
+    </div>
+
+    <div id="app-section">
+        <button id="open-app-btn" class="button">افتح التطبيق واحصل على هديتك</button>
+        <p class="countdown" id="countdown">سيتم التوجيه تلقائياً خلال <span id="countdown-number">5</span> ثواني</p>
+    </div>
+
+    <div id="download-section" style="display: none;">
+        <p id="download-text">يبدو أن التطبيق غير مثبت على جهازك</p>
+        <button id="download-btn" class="button">تنزيل التطبيق الآن</button>
+    </div>
+
+    <p class="footer" id="privacy-text">باستخدامك لهذا الرابط، فإنك توافق على <a href="https://hpp-daftree.web.app/privacy.html" target="_blank">سياسة الخصوصية</a></p>
+</div>
+
+<script>
+    // ترجمة النصوص للغات المختلفة
+    const translations = {
+        ar: {
+            title: "لقد تمت دعوتك!",
+            description: "صديقك يدعوك لتجربة تطبيق 'دفتر اليوميات'، أفضل طريقة لإدارة حساباتك وعملياتك المالية بكل سهولة.",
+            reward: "🎁 ستحصل على 3 عمليات إضافية كهدية عند التسجيل عبر هذه الدعوة!",
+            openApp: "افتح التطبيق واحصل على هديتك",
+            countdown: "سيتم التوجيه تلقائياً خلال {countdown} ثواني",
+            downloadText: "يبدو أن التطبيق غير مثبت على جهازك",
+            downloadBtn: "تنزيل التطبيق الآن",
+            privacyText: "باستخدامك لهذا الرابط، فإنك توافق على"
+        },
+        en: {
+            title: "You've been invited!",
+            description: "Your friend invites you to try the 'Daftree' app, the best way to manage your accounts and financial operations with ease.",
+            reward: "🎁 You'll get 3 additional operations as a gift when registering through this invitation!",
+            openApp: "Open the app and get your gift",
+            countdown: "Automatic redirect in {countdown} seconds",
+            downloadText: "It seems the app is not installed on your device",
+            downloadBtn: "Download the app now",
+            privacyText: "By using this link, you agree to the"
+        },
+        es: {
+            title: "¡Has sido invitado!",
+            description: "Tu amigo te invita a probar la aplicación 'Daftree', la mejor manera de gestionar tus cuentas y operaciones financieras con facilidad.",
+            reward: "🎁 ¡Obtendrás 3 operaciones adicionales como regalo al registrarte a través de esta invitación!",
+            openApp: "Abre la aplicación y obtén tu regalo",
+            countdown: "Redirección automática en {countdown} segundos",
+            downloadText: "Parece que la aplicación no está instalada en tu dispositivo",
+            downloadBtn: "Descargar la aplicación ahora",
+            privacyText: "Al usar este enlace, aceptas la"
+        }
+    };
+
+    // تحديد اللغة الافتراضية بناءً على لغة المتصفح
+    function detectLanguage() {
+        const browserLang = navigator.language || navigator.userLanguage;
+        const supportedLangs = ['ar', 'en', 'es'];
+
+        // إذا كانت اللغة المدعومة هي لغة المتصفح
+        if (supportedLangs.includes(browserLang.split('-')[0])) {
+            return browserLang.split('-')[0];
+        }
+
+        // إذا لم يتم التعرف على اللغة، استخدم العربية
+        return 'ar';
+    }
+
+    // تطبيق اللغة المحددة
+    function applyLanguage(lang) {
+        document.documentElement.lang = lang;
+
+        // تغيير اتجاه الصفحة بناءً على اللغة
+        if (lang === 'ar') {
+            document.documentElement.dir = 'rtl';
+        } else {
+            document.documentElement.dir = 'ltr';
+        }
+
+        // تحديث النصوص
+        document.getElementById('title').textContent = translations[lang].title;
+        document.getElementById('description').textContent = translations[lang].description;
+        document.getElementById('reward').textContent = translations[lang].reward;
+        document.getElementById('open-app-btn').textContent = translations[lang].openApp;
+        document.getElementById('download-text').textContent = translations[lang].downloadText;
+        document.getElementById('download-btn').textContent = translations[lang].downloadBtn;
+
+        // تحديث نص العد التنازلي
+        updateCountdownText();
+
+        // تحديث نص الخصوصية
+        const privacyEl = document.getElementById('privacy-text');
+        privacyEl.innerHTML = translations[lang].privacyText +
+            ' <a href="https://hpp-daftree.web.app/privacy.html" target="_blank">' +
+            (lang === 'ar' ? 'سياسة الخصوصية' : (lang === 'en' ? 'Privacy Policy' : 'Política de Privacidad')) +
+            '</a>';
+
+        // تحديث حالة أزرار اللغة
+        document.querySelectorAll('.language-btn').forEach(btn => {
+            if (btn.dataset.lang === lang) {
+                btn.classList.add('active');
+            } else {
+                btn.classList.remove('active');
+            }
+        });
+
+        // حفظ اللغة المختارة في localStorage
+        localStorage.setItem('selectedLanguage', lang);
+    }
+
+    // تحديث نص العد التنازلي
+    function updateCountdownText() {
+        const lang = document.documentElement.lang;
+        const countdownEl = document.getElementById('countdown');
+        const countdownNum = document.getElementById('countdown-number').textContent;
+        countdownEl.innerHTML = translations[lang].countdown.replace('{countdown}', '<span id="countdown-number">' + countdownNum + '</span>');
+    }
+
+    // تهيئة اللغة عند تحميل الصفحة
+    function initLanguage() {
+        // التحقق إذا كانت هناك لغة محفوظة مسبقاً
+        const savedLang = localStorage.getItem('selectedLanguage');
+
+        if (savedLang) {
+            applyLanguage(savedLang);
+        } else {
+            const detectedLang = detectLanguage();
+            applyLanguage(detectedLang);
+        }
+    }
+
+    // إضافة مستمعي الأحداث لأزرار اللغة
+    document.querySelectorAll('.language-btn').forEach(button => {
+        button.addEventListener('click', () => {
+            const lang = button.dataset.lang;
+            applyLanguage(lang);
+        });
+    });
+
+    // تهيئة اللغة عند تحميل الصفحة
+    window.addEventListener('DOMContentLoaded', initLanguage);
+
+    // استخراج كود الدعوة من الرابط
+    const urlParams = new URLSearchParams(window.location.search);
+    const inviteCode = urlParams.get('ref');
+
+    let countdown = 5;
+    const countdownElement = document.getElementById('countdown-number');
+
+    // إصلاح مشكلة العد التنازلي - تغيير الفاصل الزمني إلى 1000 مللي ثانية (ثانية واحدة)
+    const countdownInterval = setInterval(() => {
+        countdown--;
+        countdownElement.textContent = countdown;
+        updateCountdownText(); // تحديث النص مع كل تغيير
+
+        if (countdown <= 0) {
+            clearInterval(countdownInterval);
+            redirectToApp();
+        }
+    }, 1000); // تغيير من 2000 إلى 1000 مللي ثانية
+
+    function redirectToApp() {
+        clearInterval(countdownInterval);
+
+        if (inviteCode) {
+            // محاولة فتح التطبيق
+            window.location.href = `daftree://invite?ref=${inviteCode}`;
+
+            // إذا لم يفتح التطبيق خلال 2 ثانية، عرض خيار التنزيل
+            setTimeout(() => {
+                document.getElementById('app-section').style.display = 'none';
+                document.getElementById('download-section').style.display = 'block';
+            }, 2000);
+        } else {
+            redirectToDownload();
+        }
+    }
+
+    function redirectToDownload() {
+        let downloadUrl = "https://com-hpp-daftree.ar.uptodown.com/android";
+
+        if (inviteCode) {
+            downloadUrl += `?ref=${inviteCode}`;
+        }
+
+        window.location.href = downloadUrl;
+    }
+
+    // إضافة مستمعين للأزرار
+    document.getElementById('open-app-btn').addEventListener('click', function(e) {
+        e.preventDefault();
+        clearInterval(countdownInterval);
+        redirectToApp();
+    });
+
+    document.getElementById('download-btn').addEventListener('click', function(e) {
+        e.preventDefault();
+        redirectToDownload();
+    });
+
+    // تتبع حدث فتح رابط الدعوة
+    if (inviteCode) {
+        // إرسال بيانات التتبع إلى السيرفر (يمكن تنفيذها باستخدام fetch API)
+        fetch('https://your-backend.com/track-referral', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+                referrer_id: inviteCode,
+                event: 'referral_link_opened',
+                timestamp: new Date().toISOString()
+            })
+        }).catch(error => console.log('Tracking error:', error));
+    }
+</script>
+</body>
+</html>

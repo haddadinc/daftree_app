@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryColor">#6200EE</color>
+    <color name="secondaryColor">#03DAC5</color>
+    <color name="errorColor">#B00020</color>
+    <color name="red_500">#F44336</color>
+    <color name="green_500">#4CAF50</color>
+    <color name="grey_500">#9E9E9E</color>
+    <color name="blue_500">#2196F3</color>
+    <color name="orange_500">#FF9800</color>
+    <color name="md_theme_primary">#006492</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="error_red">#FFF44336</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_primaryContainer">#C9E6FF</color>
+    <color name="md_theme_onPrimaryContainer">#001E2F</color>
+    <color name="md_theme_secondary">#4F616E</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+    <color name="md_theme_secondaryContainer">#D2E5F5</color>
+    <color name="md_theme_onSecondaryContainer">#0B1E29</color>
+    <color name="md_theme_tertiary">#63597C</color>
+    <color name="md_theme_onTertiary">#FFFFFF</color>
+    <color name="md_theme_tertiaryContainer">#E9DDFF</color>
+    <color name="md_theme_onTertiaryContainer">#1F1635</color>
+    <color name="md_theme_error">#BA1A1A</color>
+    <color name="md_theme_onError">#FFFFFF</color>
+    <color name="md_theme_errorContainer">#FFDAD6</color>
+    <color name="md_theme_onErrorContainer">#410002</color>
+    <color name="md_theme_background">#F8F9FC</color>
+    <color name="md_theme_onBackground">#191C1E</color>
+    <color name="md_theme_surface">#F8F9FC</color>
+    <color name="md_theme_onSurface">#191C1E</color>
+    <color name="md_theme_surfaceVariant">#DDE3EA</color>
+    <color name="md_theme_onSurfaceVariant">#41484D</color>
+    <color name="md_theme_outline">#71787E</color>
+    <color name="md_theme_shadow">#000000</color>
+    <color name="md_theme_inverseSurface">#2E3133</color>
+    <color name="md_theme_inverseOnSurface">#F0F1F4</color>
+    <color name="md_theme_inversePrimary">#8DCDFF</color>
+    <color name="green">#16A34A</color>
+    <color name="red">#DC2626</color>
+    <color name="striped_row_background">#D9EBF6</color>
+    <color name="btn_stroke_color_selector">#006492</color>
+    <color name="accent_orange">#FFFF5722</color>
+    <color name="accent_orange_light">#FFFF8A65</color>
+    <!-- Text colors -->
+    <color name="text_primary">#FF212121</color>
+    <color name="text_secondary">#FF757575</color>
+    <color name="text_hint">#FFBDBDBD</color>
+    <color name="primary_blue">#FF1976D2</color>
+    <!-- Snackbar Colors -->
+    <!-- ألوان Snackbar الخاصة بالخطأ -->
+    <color name="snackbar_error_background">#66F44336</color> <!-- أحمر شفاف -->
+    <color name="snackbar_error_text">#FFFFFF</color>
+    <color name="snackbar_error_action">#FFEB3B</color>
+
+    <!-- ألوان Snackbar الخاصة بالمعلومات -->
+    <color name="snackbar_info_background">#662196F3</color> <!-- أزرق شفاف -->
+    <color name="snackbar_info_text">#FFFFFF</color>
+    <color name="snackbar_info_action">#FFEB3B</color>
+
+    <!-- ألوان Snackbar الخاصة بالنجاح -->
+    <color name="snackbar_success_background">#6626BF2C</color> <!-- أخضر شفاف -->
+    <color name="snackbar_success_text">#FFFFFF</color>
+    <color name="snackbar_success_action">#FFEB3B</color>
+
+    <!-- ألوان Snackbar الافتراضية -->
+    <color name="snackbar_default_background">#661D1818</color> <!-- رمادي شفاف -->
+    <color name="snackbar_default_text">#FFFFFF</color>
+    <color name="snackbar_default_action">#FFEB3B</color>
+
+    <color name="colorOutline">#97919D</color>
+
+    <color name="colorSurfaceVariant">#E7E0EC</color>
+    <color name="bg_light">#F6F6F6</color>
+    <color name="primary">#1E88E5</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="text_on_dark">#111111</color>
+    <color name="cl_agreement">#FFFF5722</color>
+
+
+    <color name="primaryDark">#FF3700B3</color>
+     <color name="textPrimary">#FF000000</color>
+    <color name="borderLight">#FFEEEEEE</color>
+</resources>
